@@ -1,0 +1,1469 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Concursos Wélida 1.2 | Área de estudos</title><style>
+:root{--bg:#f3f6fb;--panel:#fff;--ink:#152840;--muted:#63758b;--line:#e2e8f0;--blue:#1953aa;--accent:#c99336;--soft:#e9f1ff;--green:#16836c;--red:#c0444b;--shadow:0 5px 22px #19345a0b}html[data-theme=dark]{--bg:#111a2b;--panel:#1b283c;--ink:#edf3fc;--muted:#a0b2cb;--line:#30415a;--blue:#8ab5ff;--accent:#e5b65b;--soft:#243c60;--green:#65d5ae;--red:#ff9298;--shadow:none;color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}button,input,textarea,select{font:inherit}button{cursor:pointer;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:9px;padding:9px 13px;font-weight:650}button:hover{border-color:var(--blue);color:var(--blue)}button:disabled{opacity:.5;cursor:not-allowed}.primary{background:#1953aa;color:white;border-color:#1953aa}.primary:hover{background:#15458c;color:white}.subtle{background:var(--soft);color:var(--blue);border-color:transparent}.danger{color:var(--red)}input,textarea,select{max-width:100%;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink);padding:9px 10px}input[type=checkbox]{accent-color:#1953aa}textarea{width:100%;min-height:100px}label{display:block;color:var(--muted);font-size:13px;margin:4px 0}a{color:var(--blue)}h1,h2,h3,p{margin:0 0 10px}h1{font-size:clamp(25px,3vw,36px);letter-spacing:-1px}h2{font-size:20px}h3{font-size:16px}small,.muted{color:var(--muted)}.shell{display:grid;grid-template-columns:244px minmax(0,1fr);min-height:100vh}.side{position:sticky;top:0;height:100vh;background:#112945;color:#dce8f8;padding:23px 15px;display:flex;flex-direction:column;overflow:auto}.brand{display:flex;align-items:center;gap:11px;font-weight:800;font-size:19px;margin:0 7px 25px}.mark{display:grid;place-items:center;background:#e8b75b;color:#102745;width:39px;height:39px;border-radius:12px;font-size:23px}.side small{color:#94a8c3}.nav{display:grid;gap:3px}.nav button{border:0;background:transparent;color:#c0d0e4;text-align:left;font-weight:550;display:flex;gap:10px;align-items:center}.nav button.active,.nav button:hover{background:#294868;color:#fff}.nav span{width:23px;text-align:center}.sidefoot{margin-top:auto;padding:15px 8px 0;font-size:12px;color:#9eb4ce}.main{min-width:0}.top{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:16px 30px;background:var(--panel);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}.top select{max-width:280px;font-weight:650}.top input{width:220px}.content{max-width:1430px;margin:auto;padding:28px 30px 60px}.card{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:20px;box-shadow:var(--shadow);min-width:0}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:16px 0}.metrics{grid-template-columns:repeat(3,minmax(0,1fr))}.metric b{font-size:29px;letter-spacing:-1px;display:block}.metric small{font-weight:600}.hero{background:linear-gradient(120deg,#102d52,#1955a6);color:white;padding:28px;border-radius:19px;display:flex;align-items:center;justify-content:space-between;gap:15px;overflow:hidden}.hero small{color:#c5d9f6}.hero h2{font-size:27px}.hero button{background:#e8b75b;color:#132a43;border:0}.count{min-width:135px;text-align:center;border-left:1px solid #ffffff38;padding-left:20px}.count strong{font-size:48px;display:block;line-height:1.1}.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.between{justify-content:space-between}.stack{display:grid;gap:12px}.badge{display:inline-block;border-radius:30px;padding:3px 9px;font-size:12px;background:var(--soft);color:var(--blue);font-weight:700}.good{color:var(--green)}.bad{color:var(--red)}.ring{--n:0;width:83px;height:83px;flex:none;border-radius:50%;background:conic-gradient(var(--blue) calc(var(--n)*1%),var(--line) 0);display:grid;place-items:center;position:relative}.ring:before{content:'';position:absolute;inset:8px;border-radius:50%;background:var(--panel)}.ring b{position:relative;font-size:18px}.bar{height:8px;border-radius:10px;background:var(--line);overflow:hidden}.bar i{display:block;height:100%;background:var(--blue);border-radius:10px}.toolbar{display:flex;gap:8px;flex-wrap:wrap;margin:15px 0}.toolbar input{flex:1;min-width:140px}.topic{padding:13px 0;border-top:1px solid var(--line);display:grid;gap:9px}.topic.done .topictext{text-decoration:line-through;color:var(--muted)}.topictext{flex:1}.topic select{font-size:12px;padding:6px}.topic .actions button{font-size:12px;padding:5px 9px}.discipline{margin:12px 0}.discipline summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:10px;justify-content:space-between}.discipline summary:after{content:'▾';color:var(--muted)}.discipline[open] summary{margin-bottom:12px}.options{display:grid;gap:10px;margin:20px 0}.option{text-align:left;padding:14px;display:flex;gap:12px;align-items:center;font-weight:500}.option.selected{border-color:var(--blue);background:var(--soft)}.option.right{border-color:var(--green);color:var(--green)}.option.wrong{border-color:var(--red);color:var(--red)}.letter{border:1px solid var(--line);border-radius:7px;width:30px;height:30px;display:grid;place-items:center;flex:none;font-weight:800}.mapgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(37px,1fr));gap:6px}.mapgrid button{padding:7px 0}.mapgrid .answered{background:var(--soft);color:var(--blue)}.mapgrid .flagged{border:2px solid var(--accent)}.mapgrid .current{background:#1953aa;color:white}.flash{min-height:220px;display:grid;place-items:center;text-align:center;cursor:pointer;font-size:22px;padding:30px}.note{padding:12px;background:var(--soft);border-radius:9px;font-size:13px;color:var(--ink)}.chart{width:100%;height:190px}.chart text{fill:var(--muted);font-size:11px}.tablewrap{overflow:auto}table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:9px;border-bottom:1px solid var(--line);white-space:nowrap}th{font-size:12px;color:var(--muted)}dialog{background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:16px;padding:22px;width:min(680px,94vw);max-height:90vh;overflow:auto;box-shadow:0 12px 80px #0004}dialog::backdrop{background:#07172b88}dialog.full{width:96vw;height:94vh;max-height:94vh}dialog textarea{min-height:160px}.bottom{display:none}.toast{position:fixed;bottom:24px;right:24px;padding:13px 18px;background:#112945;color:white;border-radius:10px;z-index:20;max-width:90vw}.empty{text-align:center;padding:28px;color:var(--muted)}.mapcanvas{position:relative;overflow:auto;border:1px solid var(--line);border-radius:12px;background:radial-gradient(var(--line) 1px,transparent 1px);background-size:18px 18px;min-height:410px}.mapinner{position:relative;width:850px;height:500px;transform-origin:top left}.node{position:absolute;min-width:100px;max-width:180px;padding:12px;border-radius:10px;background:#1953aa;color:white;text-align:center;touch-action:none;cursor:grab;user-select:none;font-weight:650;overflow-wrap:anywhere}.md{white-space:pre-wrap;line-height:1.7}.calendar{display:grid;grid-template-columns:repeat(7,1fr);gap:5px}.day{min-height:68px;border:1px solid var(--line);border-radius:8px;padding:5px;overflow-wrap:anywhere;font-size:11px}.day strong{display:block;font-size:13px}.day.event{background:var(--soft)}@media(max-width:800px){.shell{display:block}.side{display:none}.top{padding:10px 13px;flex-wrap:wrap}.top select{max-width:200px}.top input{width:100%;order:3}.content{padding:18px 13px 96px}.bottom{position:fixed;bottom:0;left:0;right:0;display:flex;justify-content:space-around;background:var(--panel);border-top:1px solid var(--line);padding:7px 3px calc(7px + env(safe-area-inset-bottom));z-index:9}.bottom button{border:0;padding:4px 6px;font-size:10px;display:grid;gap:2px;text-align:center}.bottom button span{font-size:18px}.bottom button.active{color:var(--blue)}.grid{gap:10px}.metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.card{padding:14px}.hero{padding:18px}.hero h2{font-size:21px}.count{min-width:80px;padding-left:10px}.count strong{font-size:36px}.toast{bottom:83px}.calendar .day{min-height:55px;padding:3px}.mobileone{grid-template-columns:1fr!important}}@media(max-width:380px){.hero{flex-wrap:wrap}.count{border:0;text-align:left}.grid.mobileone{grid-template-columns:1fr!important}}@media(prefers-reduced-motion:no-preference){.card,button{transition:border-color .15s,background .15s}.content{animation:appear .2s ease}@keyframes appear{from{opacity:.6;transform:translateY(3px)}to{opacity:1;transform:none}}}
+
+.package-drop{border:2px dashed var(--line);border-radius:16px;padding:36px 16px;text-align:center;cursor:pointer;transition:background .15s,border-color .15s}.package-drop:hover,.package-drop.drag,.package-drop:focus-visible{border-color:var(--blue);background:var(--surface);outline:2px solid var(--blue);outline-offset:2px}.package-icon{font-size:38px;color:var(--blue);display:block}.package-preview{box-shadow:none;margin-top:14px}.package-issues{max-height:340px;overflow:auto}.package-text{white-space:pre-wrap;overflow-wrap:anywhere;max-height:220px;overflow:auto;font:inherit;padding:10px;border:1px solid var(--line);border-radius:8px}.new-content{background:#e5b759!important;color:#352600!important;text-decoration:none;display:inline-block}.package-preview label{margin:8px 0}
+</style></head><body><div class="shell"><aside class="side"><div class="brand"><div class="mark">W</div><div>Concursos Wélida<br><small style="font-size:11px;font-weight:500">Seu próximo passo.</small></div></div><div class="nav" id="nav"></div><div class="sidefoot">ESTUDO INTELIGENTE • V1.0<br>Seus dados ficam neste navegador.</div></aside><main class="main"><header class="top"><select id="examSelect" aria-label="Concurso"></select><div class="row"><button id="theme" title="Alternar tema">◐ Tema</button><button onclick="go('config')" title="Configurações">⚙</button></div><input id="global" placeholder="Buscar em tudo..." aria-label="Busca global"></header><section class="content" id="content"></section></main></div><nav class="bottom" id="bottom"></nav><dialog id="modal"></dialog><input type="file" id="file" hidden><div id="toast" class="toast" hidden></div><script type="application/json" id="seed">{
+  "id": "sesdf2027",
+  "meta": {
+    "nome": "Residência SES/DF 2027",
+    "edital": "Edital Normativo nº 1 – RP-1/SES/DF/2027",
+    "orgao": "SES/DF – FEPECS/ESPDF",
+    "banca": "IADES",
+    "area": "Enfermagem",
+    "fase": "Prova objetiva, eliminatória e classificatória",
+    "prova": "2027-01-10",
+    "questoes": 100,
+    "minutos": 240,
+    "corte": 50,
+    "basicos": 30,
+    "taxa": 120,
+    "bolsa": 4106.09,
+    "moradia": 1231.82,
+    "carga": "60h semanais, dedicação exclusiva",
+    "datas": {
+      "Abertura das inscrições": "2026-11-03",
+      "Fim das inscrições": "2026-12-20",
+      "Pagamento": "2026-12-21",
+      "Prova (provável)": "2027-01-10",
+      "Gabarito preliminar após 22h": "2027-01-10",
+      "Resultado preliminar": "2027-02-01",
+      "Resultado final": "2027-02-04",
+      "Matrícula até": "2027-03-31"
+    }
+  },
+  "programas": [
+    {
+      "nome": "Enfermagem em Centro Cirúrgico",
+      "vagas": 50,
+      "prioridades": [
+        "E3",
+        "E4",
+        "E10",
+        "E11"
+      ]
+    },
+    {
+      "nome": "Enfermagem em Obstetrícia",
+      "vagas": 15,
+      "prioridades": [
+        "E6"
+      ]
+    },
+    {
+      "nome": "Atenção ao Câncer/Oncologia",
+      "vagas": 4,
+      "prioridades": [
+        "E10",
+        "E12"
+      ]
+    },
+    {
+      "nome": "Atenção Cardíaca/Cardiovascular",
+      "vagas": 4,
+      "prioridades": [
+        "E10",
+        "E11"
+      ]
+    },
+    {
+      "nome": "Saúde da Criança e do Adolescente",
+      "vagas": 8,
+      "prioridades": [
+        "E5"
+      ]
+    },
+    {
+      "nome": "Saúde da Família",
+      "vagas": 6,
+      "prioridades": [
+        "B1",
+        "B2"
+      ]
+    },
+    {
+      "nome": "Saúde do Adulto e do Idoso",
+      "vagas": 21,
+      "prioridades": [
+        "E8"
+      ]
+    },
+    {
+      "nome": "Saúde Mental do Adulto",
+      "vagas": 6,
+      "prioridades": [
+        "E9"
+      ]
+    },
+    {
+      "nome": "Saúde Mental Infanto-Juvenil",
+      "vagas": 2,
+      "prioridades": [
+        "E9",
+        "E5"
+      ]
+    },
+    {
+      "nome": "Terapia Intensiva",
+      "vagas": 15,
+      "prioridades": [
+        "E11"
+      ]
+    },
+    {
+      "nome": "Urgência/Trauma",
+      "vagas": 10,
+      "prioridades": [
+        "E11"
+      ]
+    },
+    {
+      "nome": "Gestão para Políticas de Saúde",
+      "vagas": 3,
+      "prioridades": [
+        "B1",
+        "B2",
+        "E15"
+      ]
+    },
+    {
+      "nome": "Cuidados Paliativos",
+      "vagas": 2,
+      "prioridades": [
+        "E12"
+      ]
+    },
+    {
+      "nome": "Nefrologia",
+      "vagas": 8,
+      "prioridades": [
+        "E10"
+      ]
+    },
+    {
+      "nome": "Vigilância em Saúde e Epidemiológica",
+      "vagas": 2,
+      "prioridades": [
+        "B2",
+        "E13"
+      ]
+    },
+    {
+      "nome": "Reabilitação Física e Cognitiva",
+      "vagas": 2,
+      "prioridades": [
+        "E8",
+        "E10"
+      ]
+    },
+    {
+      "nome": "Neonatologia/Saúde Integral",
+      "vagas": 8,
+      "prioridades": [
+        "E5",
+        "E6"
+      ]
+    }
+  ],
+  "disciplinas": [
+    {
+      "id": "B1",
+      "nome": "SUS e Políticas de Saúde",
+      "bloco": "B",
+      "topicos": [
+        {
+          "id": "1.1",
+          "texto": "História das políticas de saúde no Brasil e a Reforma Sanitária brasileira."
+        },
+        {
+          "id": "1.2",
+          "texto": "Sistema Único de Saúde (SUS): princípios, diretrizes, legislações estruturantes (Lei nº 8.080/1990, Lei nº 8.142/1990 e Decreto nº 7.508/2011); organização e funcionamento; controle social."
+        },
+        {
+          "id": "1.3",
+          "texto": "Redes de Atenção à Saúde."
+        },
+        {
+          "id": "1.4",
+          "texto": "Determinantes e condicionantes sociais do processo saúde-doença; concepção ampliada de saúde; desigualdades e iniquidades em saúde."
+        },
+        {
+          "id": "1.5",
+          "texto": "Equidade e inclusão no SUS: atenção à saúde de crianças e adolescentes; pessoas idosas; LGBTQIA+; pessoas com deficiência; pessoas em situação de rua; povos originários; população negra; comunidades quilombolas; população privada de liberdade e demais grupos em situação de vulnerabilidade; enfrentamento do racismo, da discriminação e das demais formas de violência institucional."
+        }
+      ]
+    },
+    {
+      "id": "B2",
+      "nome": "Políticas Nacionais e Atenção Básica",
+      "bloco": "B",
+      "topicos": [
+        {
+          "id": "1.6",
+          "texto": "Estratégia Saúde da Família e Política Nacional de Atenção Básica."
+        },
+        {
+          "id": "1.7",
+          "texto": "Política Nacional de Educação Permanente em Saúde (Portaria GM/MS nº 198/2004 e suas alterações e atualizações)."
+        },
+        {
+          "id": "1.8",
+          "texto": "Política Nacional de Humanização."
+        },
+        {
+          "id": "1.9",
+          "texto": "Política Nacional de Vigilância em Saúde."
+        }
+      ]
+    },
+    {
+      "id": "B3",
+      "nome": "Ética, Segurança e Trabalho em Saúde",
+      "bloco": "B",
+      "topicos": [
+        {
+          "id": "1.10",
+          "texto": "Bioética e ética nas práticas de saúde."
+        },
+        {
+          "id": "1.11",
+          "texto": "Programa Nacional de Segurança do Paciente."
+        },
+        {
+          "id": "1.12",
+          "texto": "Trabalho em equipe multidisciplinar e interprofissional."
+        },
+        {
+          "id": "1.13",
+          "texto": "NR 32 – Segurança e Saúde no Trabalho em Serviços de Saúde (Portaria nº 485, de 11/11/2005)."
+        }
+      ]
+    },
+    {
+      "id": "B4",
+      "nome": "Regulamento da Residência SES/DF",
+      "bloco": "B",
+      "topicos": [
+        {
+          "id": "1.14",
+          "texto": "Regulamento dos Programas de Residência em Área Profissional da Saúde da SES/DF: Portaria SES-DF nº 493/2020, Anexo II."
+        }
+      ]
+    },
+    {
+      "id": "E1",
+      "nome": "Ética e Legislação em Enfermagem",
+      "bloco": "E",
+      "topicos": [
+        {
+          "id": "5.1",
+          "texto": "Ética e bioética em enfermagem: aspectos éticos e legais do exercício profissional."
+        }
+      ]
+    },
+    {
+      "id": "E2",
+      "nome": "Processo de Enfermagem e Semiologia",
+      "bloco": "E",
+      "topicos": [
+        {
+          "id": "5.2",
+          "texto": "O Processo de Enfermagem: Sistematização da Assistência de Enfermagem (etapas da SAE, classificação e taxonomia dos diagnósticos NANDA e intervenções NIC)."
+        },
+        {
+          "id": "5.3",
+          "texto": "Semiologia geral e dos sistemas, adulta e pediátrica."
+        }
+      ]
+    },
+    {
+      "id": "E3",
+      "nome": "Fundamentos, Biossegurança, CME e Controle de Infecção",
+      "bloco": "E",
+      "topicos": [
+        {
+          "id": "5.4",
+          "texto": "Fundamentos de Enfermagem."
+        },
+        {
+          "id": "5.5",
+          "texto": "Biossegurança nas ações de enfermagem."
+        },
+        {
+          "id": "5.6",
+          "texto": "Central de Material e Esterilização: métodos, técnicas e soluções usadas nos processos de limpeza, preparo, desinfecção, esterilização e estocagem; manuseio de materiais estéreis e controle da esterilização."
+        },
+        {
+          "id": "5.8",
+          "texto": "Ações de Enfermagem na prevenção e controle de infecção relacionada à assistência à saúde."
+        },
+        {
+          "id": "5.9",
+          "texto": "Segurança do paciente e do trabalhador."
+        }
+      ]
+    },
+    {
+      "id": "E4",
+      "nome": "Farmacologia Aplicada à Enfermagem",
+      "bloco": "E",
+      "topicos": [
+        {
+          "id": "5.7",
+          "texto": "Farmacologia aplicada à Enfermagem: farmacocinética e farmacodinâmica, preparo e administração de medicamentos, cálculos de doses, vias de administração, efeitos adversos, interações medicamentosas, segurança medicamentosa e cuidados de Enfermagem."
+        },
+        {
+          "id": "5.7.1",
+          "texto": "Cuidados e riscos ao adulto, idoso e criança em uso de medicamentos."
+        }
+      ]
+    },
+    {
+      "id": "E5",
+      "nome": "Saúde da Criança e do Adolescente",
+      "bloco": "E",
+      "topicos": [
+        {
+          "id": "5.10.1",
+          "texto": "Assistência de enfermagem na puericultura: crescimento e desenvolvimento, aleitamento materno, alimentação, imunização, prevenção de agravos."
+        },
+        {
+          "id": "5.10.2",
+          "texto": "Acompanhamento do desenvolvimento e atenção às condições agudas e crônicas nesses ciclos de vida."
+        }
+      ]
+    },
+    {
+      "id": "E6",
+      "nome": "Saúde da Mulher",
+      "bloco": "E",
+      "topicos": [
+        {
+          "id": "5.11.1",
+          "texto": "Conhecimentos fundamentais: PNAISM, anatomia do sistema reprodutor feminino, saúde sexual e reprodutiva, planejamento reprodutivo."
+        },
+        {
+          "id": "5.11.2",
+          "texto": "Fisiologia do organismo materno, adaptação gravídica."
+        },
+        {
+          "id": "5.11.3",
+          "texto": "Atenção pré-natal de baixo risco, prevenção e rastreamento de agravos no pré-natal de risco habitual."
+        },
+        {
+          "id": "5.11.4",
+          "texto": "Ciclo gravídico-puerperal: diagnóstico de gravidez, modificações maternas, consulta pré-natal, idade gestacional e data provável do parto, aleitamento materno."
+        },
+        {
+          "id": "5.11.5",
+          "texto": "Política de humanização do parto e nascimento, parto e puerpério, aleitamento materno e humanização da assistência."
+        }
+      ]
+    },
+    {
+      "id": "E7",
+      "nome": "Saúde do Homem e do Trabalhador",
+      "bloco": "E",
+      "topicos": [
+        {
+          "id": "5.12",
+          "texto": "Saúde do homem: promoção da saúde, prevenção de agravos, saúde sexual e reprodutiva e condições prevalentes."
+        },
+        {
+          "id": "5.14",
+          "texto": "Saúde do trabalhador: promoção da saúde, prevenção de doenças e agravos relacionados ao trabalho, riscos ocupacionais e vigilância em saúde do trabalhador."
+        }
+      ]
+    },
+    {
+      "id": "E8",
+      "nome": "Saúde do Adulto e do Idoso",
+      "bloco": "E",
+      "topicos": [
+        {
+          "id": "5.13",
+          "texto": "Avaliação integral, prevenção de agravos, condições crônicas, envelhecimento saudável, avaliação multidimensional, prevenção de incapacidades e cuidados paliativos."
+        },
+        {
+          "id": "5.13.1",
+          "texto": "Doenças mentais na pessoa idosa (depressão, demência, delirium); doenças comuns (Parkinson e Alzheimer)."
+        },
+        {
+          "id": "5.13.2",
+          "texto": "Síndromes geriátricas (incapacidade cognitiva, instabilidade postural, imobilidade, incontinências, iatrogenias)."
+        },
+        {
+          "id": "5.13.3",
+          "texto": "Emergências geriátricas."
+        }
+      ]
+    },
+    {
+      "id": "E9",
+      "nome": "Saúde Mental",
+      "bloco": "E",
+      "topicos": [
+        {
+          "id": "5.15",
+          "texto": "Atenção psicossocial, transtornos mentais, acolhimento, manejo de crise, redução de danos, reabilitação psicossocial e Rede de Atenção Psicossocial."
+        }
+      ]
+    },
+    {
+      "id": "E10",
+      "nome": "Enfermagem Clínica e Cirúrgica",
+      "bloco": "E",
+      "topicos": [
+        {
+          "id": "5.16",
+          "texto": "Assistência às alterações dos sistemas cardiovascular, respiratório, neurológico, renal, endócrino, digestório, hematológico e musculoesquelético; cuidados pré, trans e pós-operatórios e recuperação pós-anestésica."
+        },
+        {
+          "id": "5.16.1",
+          "texto": "Cuidados ao adulto, idoso e criança no pré, trans e pós-operatório e fatores de risco à vida do paciente."
+        },
+        {
+          "id": "5.16.2",
+          "texto": "Assistência de enfermagem nas emergências neurológicas e cardiovasculares."
+        },
+        {
+          "id": "5.20",
+          "texto": "Assistência aos portadores de alterações nos sistemas renal, neurológico e musculoesquelético."
+        },
+        {
+          "id": "5.23",
+          "texto": "Indicações, contraindicações e cuidados com cateteres, sondas e ostomias: tubo orotraqueal, traqueostomia, gastrostomia, sonda enteral, sonda vesical, cateter venoso central, port-a-cath."
+        }
+      ]
+    },
+    {
+      "id": "E11",
+      "nome": "Paciente Crítico, Urgência e Emergência",
+      "bloco": "E",
+      "topicos": [
+        {
+          "id": "5.17",
+          "texto": "Pessoa em estado grave: monitoramento, sinais de deterioração, UTI e semi-intensiva, suporte ventilatório, dispositivos invasivos, principais medicamentos e soluções em alta complexidade."
+        },
+        {
+          "id": "5.18",
+          "texto": "Urgências e emergências: avaliação e atendimento inicial, suporte básico e avançado de vida, emergências cardiovasculares e neurológicas, insuficiência respiratória, choque, sepse, anafilaxia, traumas, politraumatismos e acidentes por animais peçonhentos."
+        },
+        {
+          "id": "5.18.1",
+          "texto": "Traumas: traumatismo cranioencefálico, torácico, abdominal e politrauma."
+        }
+      ]
+    },
+    {
+      "id": "E12",
+      "nome": "Cuidados Paliativos",
+      "bloco": "E",
+      "topicos": [
+        {
+          "id": "5.19",
+          "texto": "Cuidados paliativos e de fim de vida: controle de sintomas, conforto, comunicação, apoio à família, dignidade, autonomia e cuidado humanizado."
+        }
+      ]
+    },
+    {
+      "id": "E13",
+      "nome": "Imunizações",
+      "bloco": "E",
+      "topicos": [
+        {
+          "id": "5.21",
+          "texto": "Programa Nacional de Imunizações, calendário vacinal, rede de frio, conservação, preparo e administração de imunobiológicos, ESAVI e vigilância e cobertura vacinal."
+        }
+      ]
+    },
+    {
+      "id": "E14",
+      "nome": "Pesquisa e Prática Baseada em Evidências",
+      "bloco": "E",
+      "topicos": [
+        {
+          "id": "5.22",
+          "texto": "Pesquisa em Enfermagem e Prática Baseada em Evidências."
+        }
+      ]
+    },
+    {
+      "id": "E15",
+      "nome": "Habilidades (cobradas de forma transversal)",
+      "bloco": "E",
+      "topicos": [
+        {
+          "id": "5.24.1",
+          "texto": "Procedimentos básicos: sondagens, curativos, administração de medicamentos e oxigenoterapia."
+        },
+        {
+          "id": "5.24.2",
+          "texto": "Aplicar o Processo de Enfermagem na organização do cuidado."
+        },
+        {
+          "id": "5.24.3",
+          "texto": "Interpretar dados clínicos, sinais, sintomas e exames para identificar necessidades e prioridades."
+        },
+        {
+          "id": "5.24.4",
+          "texto": "Analisar situações clínicas e fundamentar decisões de enfermagem."
+        },
+        {
+          "id": "5.24.5",
+          "texto": "Selecionar intervenções adequadas aos diferentes ciclos de vida e níveis de atenção."
+        },
+        {
+          "id": "5.24.6",
+          "texto": "Reconhecer urgências e emergências e as condutas pertinentes."
+        },
+        {
+          "id": "5.24.7",
+          "texto": "Analisar riscos assistenciais e medidas de prevenção de incidentes e eventos adversos."
+        },
+        {
+          "id": "5.24.8",
+          "texto": "Planejar e avaliar ações de promoção, prevenção e educação em saúde."
+        },
+        {
+          "id": "5.24.9",
+          "texto": "Analisar o processo de trabalho em enfermagem, a gestão do cuidado e a organização dos serviços."
+        },
+        {
+          "id": "5.24.10",
+          "texto": "Interpretar e aplicar evidências científicas na tomada de decisão."
+        }
+      ]
+    }
+  ],
+  "questoes": [
+    {
+      "id": "ex1",
+      "enunciado": "Qual princípio do SUS assegura acesso a todas as pessoas?",
+      "alternativas": [
+        "Universalidade",
+        "Seletividade por renda",
+        "Exclusão territorial",
+        "Contribuição prévia"
+      ],
+      "gabarito": "A",
+      "comentario": "Universalidade garante acesso sem discriminação.",
+      "bloco": "B",
+      "disciplina": "B1",
+      "topico": "1.2",
+      "banca": "IADES – exemplo",
+      "ano": 2027,
+      "fonte": "",
+      "exemplo": true
+    },
+    {
+      "id": "ex2",
+      "enunciado": "Qual característica identifica uma rede de atenção?",
+      "alternativas": [
+        "Serviços sem comunicação",
+        "Integração entre pontos de atenção",
+        "Apenas hospitais",
+        "Apenas atendimento privado"
+      ],
+      "gabarito": "B",
+      "comentario": "A rede articula serviços e níveis de atenção.",
+      "bloco": "B",
+      "disciplina": "B1",
+      "topico": "1.3",
+      "banca": "IADES – exemplo",
+      "ano": 2027,
+      "fonte": "",
+      "exemplo": true
+    },
+    {
+      "id": "ex3",
+      "enunciado": "A atenção primária deve favorecer qual atributo?",
+      "alternativas": [
+        "Fragmentação",
+        "Internação obrigatória",
+        "Longitudinalidade",
+        "Acesso exclusivamente hospitalar"
+      ],
+      "gabarito": "C",
+      "comentario": "Longitudinalidade é o acompanhamento ao longo do tempo.",
+      "bloco": "B",
+      "disciplina": "B2",
+      "topico": "1.6",
+      "banca": "IADES – exemplo",
+      "ano": 2027,
+      "fonte": "",
+      "exemplo": true
+    },
+    {
+      "id": "ex4",
+      "enunciado": "Qual prática favorece a humanização?",
+      "alternativas": [
+        "Desconsiderar preferências",
+        "Impedir comunicação",
+        "Padronizar sem avaliar necessidades",
+        "Escuta qualificada"
+      ],
+      "gabarito": "D",
+      "comentario": "A escuta reconhece necessidades e singularidades.",
+      "bloco": "B",
+      "disciplina": "B2",
+      "topico": "1.8",
+      "banca": "IADES – exemplo",
+      "ano": 2027,
+      "fonte": "",
+      "exemplo": true
+    },
+    {
+      "id": "ex5",
+      "enunciado": "Qual princípio bioético envolve respeitar decisões informadas?",
+      "alternativas": [
+        "Autonomia",
+        "Paternalismo obrigatório",
+        "Sigilo absoluto em qualquer situação",
+        "Coerção"
+      ],
+      "gabarito": "A",
+      "comentario": "Autonomia envolve participação informada nas decisões.",
+      "bloco": "B",
+      "disciplina": "B3",
+      "topico": "1.10",
+      "banca": "IADES – exemplo",
+      "ano": 2027,
+      "fonte": "",
+      "exemplo": true
+    },
+    {
+      "id": "ex6",
+      "enunciado": "Qual ação contribui para segurança do paciente?",
+      "alternativas": [
+        "Omitir incidentes",
+        "Identificação correta",
+        "Usar apenas o leito como identificação",
+        "Ignorar alergias"
+      ],
+      "gabarito": "B",
+      "comentario": "Identificar corretamente ajuda a evitar trocas.",
+      "bloco": "B",
+      "disciplina": "B3",
+      "topico": "1.11",
+      "banca": "IADES – exemplo",
+      "ano": 2027,
+      "fonte": "",
+      "exemplo": true
+    },
+    {
+      "id": "ex7",
+      "enunciado": "Para confirmar uma regra de residência SES/DF, qual fonte priorizar?",
+      "alternativas": [
+        "Mensagem anônima",
+        "Comentário sem fonte",
+        "Regulamento oficial vigente",
+        "Regra de outro estado"
+      ],
+      "gabarito": "C",
+      "comentario": "Consultar o texto oficial vigente e suas alterações.",
+      "bloco": "B",
+      "disciplina": "B4",
+      "topico": "1.14",
+      "banca": "IADES – exemplo",
+      "ano": 2027,
+      "fonte": "",
+      "exemplo": true
+    },
+    {
+      "id": "ex8",
+      "enunciado": "Como estudar um regulamento que sofreu alterações?",
+      "alternativas": [
+        "Usar apenas versão antiga",
+        "Ignorar anexos",
+        "Confiar apenas em resumos",
+        "Consultar a versão vigente e atos modificadores"
+      ],
+      "gabarito": "D",
+      "comentario": "A leitura da versão vigente evita normas superadas.",
+      "bloco": "B",
+      "disciplina": "B4",
+      "topico": "1.14",
+      "banca": "IADES – exemplo",
+      "ano": 2027,
+      "fonte": "",
+      "exemplo": true
+    },
+    {
+      "id": "ex9",
+      "enunciado": "Qual conduta preserva a confidencialidade?",
+      "alternativas": [
+        "Compartilhar dados apenas com autorização ou fundamento pertinente",
+        "Publicar prontuário em rede social",
+        "Comentar caso identificável em local público",
+        "Enviar dados a qualquer conhecido"
+      ],
+      "gabarito": "A",
+      "comentario": "O acesso deve ser limitado à finalidade legítima.",
+      "bloco": "E",
+      "disciplina": "E1",
+      "topico": "5.1",
+      "banca": "IADES – exemplo",
+      "ano": 2027,
+      "fonte": "",
+      "exemplo": true
+    },
+    {
+      "id": "ex10",
+      "enunciado": "Diante de uma dúvida ética, o que fazer?",
+      "alternativas": [
+        "Omitir o fato",
+        "Consultar normas profissionais aplicáveis",
+        "Seguir opinião sem fundamento",
+        "Ignorar o código de ética"
+      ],
+      "gabarito": "B",
+      "comentario": "Normas e orientação institucional fundamentam a decisão.",
+      "bloco": "E",
+      "disciplina": "E1",
+      "topico": "5.1",
+      "banca": "IADES – exemplo",
+      "ano": 2027,
+      "fonte": "",
+      "exemplo": true
+    },
+    {
+      "id": "ex11",
+      "enunciado": "Qual etapa identifica respostas humanas a condições de saúde?",
+      "alternativas": [
+        "Faturamento",
+        "Alta administrativa",
+        "Diagnóstico de enfermagem",
+        "Esterilização"
+      ],
+      "gabarito": "C",
+      "comentario": "O diagnóstico de enfermagem fundamenta o planejamento.",
+      "bloco": "E",
+      "disciplina": "E2",
+      "topico": "5.2",
+      "banca": "IADES – exemplo",
+      "ano": 2027,
+      "fonte": "",
+      "exemplo": true
+    },
+    {
+      "id": "ex12",
+      "enunciado": "Qual técnica utiliza a observação no exame físico?",
+      "alternativas": [
+        "Percussão",
+        "Palpação",
+        "Ausculta",
+        "Inspeção"
+      ],
+      "gabarito": "D",
+      "comentario": "Inspeção é a observação sistemática.",
+      "bloco": "E",
+      "disciplina": "E2",
+      "topico": "5.3",
+      "banca": "IADES – exemplo",
+      "ano": 2027,
+      "fonte": "",
+      "exemplo": true
+    },
+    {
+      "id": "ex13",
+      "enunciado": "Quando aplicar precauções padrão?",
+      "alternativas": [
+        "Na assistência a todos os pacientes",
+        "Somente com diagnóstico infeccioso",
+        "Apenas na UTI",
+        "Somente após exposição"
+      ],
+      "gabarito": "A",
+      "comentario": "Precauções padrão são aplicadas a todos.",
+      "bloco": "E",
+      "disciplina": "E3",
+      "topico": "5.5",
+      "banca": "IADES – exemplo",
+      "ano": 2027,
+      "fonte": "",
+      "exemplo": true
+    },
+    {
+      "id": "ex14",
+      "enunciado": "Qual etapa deve preceder a esterilização de artigos reutilizáveis?",
+      "alternativas": [
+        "Armazenamento final",
+        "Limpeza adequada",
+        "Distribuição",
+        "Uso imediato sem processamento"
+      ],
+      "gabarito": "B",
+      "comentario": "Resíduos podem comprometer o processamento.",
+      "bloco": "E",
+      "disciplina": "E3",
+      "topico": "5.6",
+      "banca": "IADES – exemplo",
+      "ano": 2027,
+      "fonte": "",
+      "exemplo": true
+    },
+    {
+      "id": "ex15",
+      "enunciado": "Qual conceito descreve o que o organismo faz com o fármaco?",
+      "alternativas": [
+        "Farmacodinâmica",
+        "Semiologia",
+        "Farmacocinética",
+        "Imunogenicidade"
+      ],
+      "gabarito": "C",
+      "comentario": "Farmacocinética abrange absorção, distribuição, metabolismo e excreção.",
+      "bloco": "E",
+      "disciplina": "E4",
+      "topico": "5.7",
+      "banca": "IADES – exemplo",
+      "ano": 2027,
+      "fonte": "",
+      "exemplo": true
+    },
+    {
+      "id": "ex16",
+      "enunciado": "Antes de administrar um medicamento, qual cuidado é essencial?",
+      "alternativas": [
+        "Ignorar alergias",
+        "Usar doses de outro paciente",
+        "Dispensar conferência",
+        "Conferir identificação, prescrição e alergias"
+      ],
+      "gabarito": "D",
+      "comentario": "A conferência reduz riscos evitáveis.",
+      "bloco": "E",
+      "disciplina": "E4",
+      "topico": "5.7.1",
+      "banca": "IADES – exemplo",
+      "ano": 2027,
+      "fonte": "",
+      "exemplo": true
+    },
+    {
+      "id": "ex17",
+      "enunciado": "Qual prática integra a puericultura?",
+      "alternativas": [
+        "Acompanhar crescimento e desenvolvimento",
+        "Avaliar apenas na doença",
+        "Ignorar vacinação",
+        "Desconsiderar alimentação"
+      ],
+      "gabarito": "A",
+      "comentario": "A puericultura acompanha o desenvolvimento integral.",
+      "bloco": "E",
+      "disciplina": "E5",
+      "topico": "5.10.1",
+      "banca": "IADES – exemplo",
+      "ano": 2027,
+      "fonte": "",
+      "exemplo": true
+    },
+    {
+      "id": "ex18",
+      "enunciado": "Qual informação ajuda no acompanhamento infantil?",
+      "alternativas": [
+        "Somente número do leito",
+        "Histórico e evolução do desenvolvimento",
+        "Apenas profissão dos pais",
+        "Apenas altura em um dia"
+      ],
+      "gabarito": "B",
+      "comentario": "A evolução longitudinal é importante.",
+      "bloco": "E",
+      "disciplina": "E5",
+      "topico": "5.10.2",
+      "banca": "IADES – exemplo",
+      "ano": 2027,
+      "fonte": "",
+      "exemplo": true
+    },
+    {
+      "id": "ex19",
+      "enunciado": "Qual objetivo do pré-natal?",
+      "alternativas": [
+        "Dispensar avaliação clínica",
+        "Evitar orientações",
+        "Identificar riscos e acompanhar a gestação",
+        "Realizar apenas no parto"
+      ],
+      "gabarito": "C",
+      "comentario": "O acompanhamento permite prevenção e identificação de agravos.",
+      "bloco": "E",
+      "disciplina": "E6",
+      "topico": "5.11.3",
+      "banca": "IADES – exemplo",
+      "ano": 2027,
+      "fonte": "",
+      "exemplo": true
+    },
+    {
+      "id": "ex20",
+      "enunciado": "Qual conduta favorece cuidado humanizado no parto?",
+      "alternativas": [
+        "Impedir diálogo",
+        "Ignorar consentimento",
+        "Desconsiderar privacidade",
+        "Respeitar escolhas informadas"
+      ],
+      "gabarito": "D",
+      "comentario": "Respeito e informação sustentam o cuidado humanizado.",
+      "bloco": "E",
+      "disciplina": "E6",
+      "topico": "5.11.5",
+      "banca": "IADES – exemplo",
+      "ano": 2027,
+      "fonte": "",
+      "exemplo": true
+    },
+    {
+      "id": "ex21",
+      "enunciado": "Qual estratégia favorece saúde do homem?",
+      "alternativas": [
+        "Promoção e prevenção com acesso oportuno",
+        "Atendimento apenas em emergência",
+        "Excluir ações educativas",
+        "Ignorar saúde mental"
+      ],
+      "gabarito": "A",
+      "comentario": "A atenção integral inclui prevenção e promoção.",
+      "bloco": "E",
+      "disciplina": "E7",
+      "topico": "5.12",
+      "banca": "IADES – exemplo",
+      "ano": 2027,
+      "fonte": "",
+      "exemplo": true
+    },
+    {
+      "id": "ex22",
+      "enunciado": "Qual medida contribui para saúde do trabalhador?",
+      "alternativas": [
+        "Ignorar acidentes",
+        "Identificar riscos ocupacionais",
+        "Dispensar prevenção",
+        "Ocultar exposições"
+      ],
+      "gabarito": "B",
+      "comentario": "Reconhecer riscos permite planejar medidas preventivas.",
+      "bloco": "E",
+      "disciplina": "E7",
+      "topico": "5.14",
+      "banca": "IADES – exemplo",
+      "ano": 2027,
+      "fonte": "",
+      "exemplo": true
+    },
+    {
+      "id": "ex23",
+      "enunciado": "Qual abordagem é adequada à pessoa idosa?",
+      "alternativas": [
+        "Avaliar somente idade cronológica",
+        "Ignorar funcionalidade",
+        "Avaliação multidimensional",
+        "Desconsiderar rede de apoio"
+      ],
+      "gabarito": "C",
+      "comentario": "A avaliação inclui dimensões clínica, funcional e social.",
+      "bloco": "E",
+      "disciplina": "E8",
+      "topico": "5.13",
+      "banca": "IADES – exemplo",
+      "ano": 2027,
+      "fonte": "",
+      "exemplo": true
+    },
+    {
+      "id": "ex24",
+      "enunciado": "Qual característica é típica do delirium?",
+      "alternativas": [
+        "Curso sempre estável por anos",
+        "Ausência de alteração cognitiva",
+        "Melhora obrigatória sem avaliação",
+        "Alteração aguda e flutuante da atenção"
+      ],
+      "gabarito": "D",
+      "comentario": "Delirium costuma ter início agudo e flutuação.",
+      "bloco": "E",
+      "disciplina": "E8",
+      "topico": "5.13.1",
+      "banca": "IADES – exemplo",
+      "ano": 2027,
+      "fonte": "",
+      "exemplo": true
+    },
+    {
+      "id": "ex25",
+      "enunciado": "Qual objetivo da reabilitação psicossocial?",
+      "alternativas": [
+        "Promover autonomia e participação social",
+        "Isolamento permanente",
+        "Excluir a família sempre",
+        "Restringir acesso à comunidade"
+      ],
+      "gabarito": "A",
+      "comentario": "A reabilitação favorece inclusão e autonomia.",
+      "bloco": "E",
+      "disciplina": "E9",
+      "topico": "5.15",
+      "banca": "IADES – exemplo",
+      "ano": 2027,
+      "fonte": "",
+      "exemplo": true
+    },
+    {
+      "id": "ex26",
+      "enunciado": "Qual atitude favorece acolhimento?",
+      "alternativas": [
+        "Ridicularização",
+        "Escuta sem julgamento",
+        "Ameaças",
+        "Ignorar sofrimento"
+      ],
+      "gabarito": "B",
+      "comentario": "A escuta qualificada favorece vínculo.",
+      "bloco": "E",
+      "disciplina": "E9",
+      "topico": "5.15",
+      "banca": "IADES – exemplo",
+      "ano": 2027,
+      "fonte": "",
+      "exemplo": true
+    },
+    {
+      "id": "ex27",
+      "enunciado": "Qual prática favorece segurança perioperatória?",
+      "alternativas": [
+        "Dispensar identificação",
+        "Ignorar alergias",
+        "Verificação sistemática de paciente e procedimento",
+        "Omitir registros"
+      ],
+      "gabarito": "C",
+      "comentario": "A verificação sistemática reduz riscos de troca e omissão.",
+      "bloco": "E",
+      "disciplina": "E10",
+      "topico": "5.16.1",
+      "banca": "IADES – exemplo",
+      "ano": 2027,
+      "fonte": "",
+      "exemplo": true
+    },
+    {
+      "id": "ex28",
+      "enunciado": "Qual cuidado geral é relevante para dispositivos invasivos?",
+      "alternativas": [
+        "Ignorar sinais locais",
+        "Manter sem reavaliar indicação",
+        "Manipular sem higiene",
+        "Avaliar necessidade e sinais de complicações"
+      ],
+      "gabarito": "D",
+      "comentario": "Avaliação e técnica apropriada ajudam a prevenir complicações.",
+      "bloco": "E",
+      "disciplina": "E10",
+      "topico": "5.23",
+      "banca": "IADES – exemplo",
+      "ano": 2027,
+      "fonte": "",
+      "exemplo": true
+    },
+    {
+      "id": "ex29",
+      "enunciado": "Qual objetivo do monitoramento de paciente crítico?",
+      "alternativas": [
+        "Detectar deterioração precocemente",
+        "Substituir toda avaliação clínica",
+        "Registrar apenas na alta",
+        "Ignorar tendências"
+      ],
+      "gabarito": "A",
+      "comentario": "Monitoramento permite identificar mudanças precoces.",
+      "bloco": "E",
+      "disciplina": "E11",
+      "topico": "5.17",
+      "banca": "IADES – exemplo",
+      "ano": 2027,
+      "fonte": "",
+      "exemplo": true
+    },
+    {
+      "id": "ex30",
+      "enunciado": "Qual abordagem estrutura a avaliação inicial no trauma?",
+      "alternativas": [
+        "Começar por histórico social extenso",
+        "Priorizar ameaças imediatas à vida",
+        "Aguardar todos os exames antes de avaliar",
+        "Ignorar ventilação"
+      ],
+      "gabarito": "B",
+      "comentario": "A avaliação inicial prioriza condições ameaçadoras à vida.",
+      "bloco": "E",
+      "disciplina": "E11",
+      "topico": "5.18.1",
+      "banca": "IADES – exemplo",
+      "ano": 2027,
+      "fonte": "",
+      "exemplo": true
+    },
+    {
+      "id": "ex31",
+      "enunciado": "Qual objetivo dos cuidados paliativos?",
+      "alternativas": [
+        "Abandonar tratamento",
+        "Excluir comunicação",
+        "Aliviar sofrimento e melhorar qualidade de vida",
+        "Ignorar preferências"
+      ],
+      "gabarito": "C",
+      "comentario": "Cuidados paliativos integram conforto e qualidade de vida.",
+      "bloco": "E",
+      "disciplina": "E12",
+      "topico": "5.19",
+      "banca": "IADES – exemplo",
+      "ano": 2027,
+      "fonte": "",
+      "exemplo": true
+    },
+    {
+      "id": "ex32",
+      "enunciado": "Como apoiar a família em cuidados paliativos?",
+      "alternativas": [
+        "Omitir toda informação",
+        "Impedir perguntas",
+        "Ignorar necessidades emocionais",
+        "Comunicação clara e acolhedora"
+      ],
+      "gabarito": "D",
+      "comentario": "A comunicação é componente essencial do cuidado.",
+      "bloco": "E",
+      "disciplina": "E12",
+      "topico": "5.19",
+      "banca": "IADES – exemplo",
+      "ano": 2027,
+      "fonte": "",
+      "exemplo": true
+    },
+    {
+      "id": "ex33",
+      "enunciado": "Qual finalidade da rede de frio?",
+      "alternativas": [
+        "Preservar a qualidade dos imunobiológicos",
+        "Aumentar temperatura livremente",
+        "Substituir controle de validade",
+        "Eliminar registro"
+      ],
+      "gabarito": "A",
+      "comentario": "Conservação apropriada mantém a qualidade.",
+      "bloco": "E",
+      "disciplina": "E13",
+      "topico": "5.21",
+      "banca": "IADES – exemplo",
+      "ano": 2027,
+      "fonte": "",
+      "exemplo": true
+    },
+    {
+      "id": "ex34",
+      "enunciado": "Qual ação favorece vigilância de vacinação?",
+      "alternativas": [
+        "Excluir registros",
+        "Registrar doses e acompanhar cobertura",
+        "Ignorar eventos adversos",
+        "Vacinar sem documentação"
+      ],
+      "gabarito": "B",
+      "comentario": "Registros apoiam acompanhamento e vigilância.",
+      "bloco": "E",
+      "disciplina": "E13",
+      "topico": "5.21",
+      "banca": "IADES – exemplo",
+      "ano": 2027,
+      "fonte": "",
+      "exemplo": true
+    },
+    {
+      "id": "ex35",
+      "enunciado": "O que caracteriza prática baseada em evidências?",
+      "alternativas": [
+        "Usar somente opinião pessoal",
+        "Ignorar pesquisa",
+        "Integrar evidências, experiência e preferências",
+        "Aplicar regra sem contexto"
+      ],
+      "gabarito": "C",
+      "comentario": "A decisão integra evidência, experiência e contexto do paciente.",
+      "bloco": "E",
+      "disciplina": "E14",
+      "topico": "5.22",
+      "banca": "IADES – exemplo",
+      "ano": 2027,
+      "fonte": "",
+      "exemplo": true
+    },
+    {
+      "id": "ex36",
+      "enunciado": "Ao avaliar um estudo, o que considerar?",
+      "alternativas": [
+        "Apenas o título",
+        "Somente o número de páginas",
+        "Apenas a fama do autor",
+        "Método, limitações e aplicabilidade"
+      ],
+      "gabarito": "D",
+      "comentario": "A avaliação crítica considera validade e pertinência.",
+      "bloco": "E",
+      "disciplina": "E14",
+      "topico": "5.22",
+      "banca": "IADES – exemplo",
+      "ano": 2027,
+      "fonte": "",
+      "exemplo": true
+    },
+    {
+      "id": "ex37",
+      "enunciado": "Qual etapa ajuda a definir prioridades clínicas?",
+      "alternativas": [
+        "Interpretar dados e identificar necessidades",
+        "Ignorar sinais vitais",
+        "Escolher ações aleatórias",
+        "Dispensar avaliação"
+      ],
+      "gabarito": "A",
+      "comentario": "Dados clínicos fundamentam prioridades.",
+      "bloco": "E",
+      "disciplina": "E15",
+      "topico": "5.24.3",
+      "banca": "IADES – exemplo",
+      "ano": 2027,
+      "fonte": "",
+      "exemplo": true
+    },
+    {
+      "id": "ex38",
+      "enunciado": "Qual ação favorece prevenção de incidentes?",
+      "alternativas": [
+        "Ocultar falhas",
+        "Identificar riscos e implementar barreiras",
+        "Ignorar processos",
+        "Dispensar comunicação"
+      ],
+      "gabarito": "B",
+      "comentario": "Barreiras e avaliação de riscos contribuem para segurança.",
+      "bloco": "E",
+      "disciplina": "E15",
+      "topico": "5.24.7",
+      "banca": "IADES – exemplo",
+      "ano": 2027,
+      "fonte": "",
+      "exemplo": true
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "f0",
+      "frente": "Qual princípio do SUS assegura acesso a todas as pessoas?",
+      "verso": "Universalidade — Universalidade garante acesso sem discriminação.",
+      "topico": "1.2",
+      "exemplo": true
+    },
+    {
+      "id": "f1",
+      "frente": "Qual característica identifica uma rede de atenção?",
+      "verso": "Integração entre pontos de atenção — A rede articula serviços e níveis de atenção.",
+      "topico": "1.3",
+      "exemplo": true
+    },
+    {
+      "id": "f2",
+      "frente": "A atenção primária deve favorecer qual atributo?",
+      "verso": "Longitudinalidade — Longitudinalidade é o acompanhamento ao longo do tempo.",
+      "topico": "1.6",
+      "exemplo": true
+    },
+    {
+      "id": "f3",
+      "frente": "Qual prática favorece a humanização?",
+      "verso": "Escuta qualificada — A escuta reconhece necessidades e singularidades.",
+      "topico": "1.8",
+      "exemplo": true
+    },
+    {
+      "id": "f4",
+      "frente": "Qual princípio bioético envolve respeitar decisões informadas?",
+      "verso": "Autonomia — Autonomia envolve participação informada nas decisões.",
+      "topico": "1.10",
+      "exemplo": true
+    }
+  ],
+  "simulados": [
+    {
+      "id": "demo",
+      "nome": "Simulado curto de demonstração",
+      "questoes": [
+        "ex1",
+        "ex2",
+        "ex3",
+        "ex4",
+        "ex5"
+      ],
+      "minutos": 12,
+      "exemplo": true
+    }
+  ],
+  "fontes": [
+    {
+      "id": "iades",
+      "nome": "IADES",
+      "url": "https://www.iades.com.br/",
+      "tipo": "edital",
+      "topicos": [],
+      "feed": ""
+    },
+    {
+      "id": "fepecs",
+      "nome": "FEPECS/ESPDF",
+      "url": "https://www.fepecs.edu.br/",
+      "tipo": "edital",
+      "topicos": [],
+      "feed": ""
+    },
+    {
+      "id": "dodf",
+      "nome": "DODF",
+      "url": "https://www.dodf.df.gov.br/",
+      "tipo": "legislação",
+      "topicos": [
+        "1.14"
+      ],
+      "feed": ""
+    },
+    {
+      "id": "ms",
+      "nome": "Ministério da Saúde",
+      "url": "https://www.gov.br/saude/pt-br",
+      "tipo": "protocolo",
+      "topicos": [
+        "1.2",
+        "1.6",
+        "5.21"
+      ],
+      "feed": ""
+    },
+    {
+      "id": "cofen",
+      "nome": "COFEN",
+      "url": "https://www.cofen.gov.br/",
+      "tipo": "legislação",
+      "topicos": [
+        "5.1",
+        "5.2"
+      ],
+      "feed": ""
+    },
+    {
+      "id": "planalto",
+      "nome": "Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8080.htm",
+      "tipo": "legislação",
+      "topicos": [
+        "1.2"
+      ],
+      "feed": ""
+    }
+  ],
+  "atualizacoes": []
+}</script><script>
+'use strict';
+const $=id=>document.getElementById(id),seed=JSON.parse($('seed').textContent), KEY='concursos-welida-v1',uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,8),today=()=>new Date().toLocaleDateString('sv-SE'),dateadd=(n)=>{let d=new Date();d.setDate(d.getDate()+n);return d.toLocaleDateString('sv-SE')},fmt=d=>d?String(d).slice(0,10).split('-').reverse().join('/'):'—',esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),safeurl=u=>/^https?:\/\//i.test(u||'')?esc(u):'#',pct=(n,d)=>d?Math.round(n/d*100):0,letters='ABCDE', money=n=>Number(n||0).toLocaleString('pt-BR',{style:'currency',currency:'BRL'}),bl=b=>b==='B'?'Conhecimentos Básicos':'Conhecimentos Específicos – Enfermagem';
+const fresh=()=>({active:seed.id,theme:'light',exams:[seed],states:{}});let db=fresh(),storageDB=null,storageMode='loading',storageBusy=false,storageError='';let page='home', filter={status:'all',block:'all',search:''},qf={block:'all',disc:[],topic:'all',tab:'all',search:'',book:'all'},qi=0,selected='',revealed=false,qstart=Date.now(),qclock=false,qhide=false,flashId=null,flipped=false,flashFilter='all',flashTopic='all',mapZoom=1,calOffset=0,pomo=null,toastTimer;
+function blank(){return {topics:{},attempts:[],reviews:[],results:[],logs:[],favorites:[],qnotes:{},errors:{},reports:[],books:[],goals:{acertos:80,questoes:150,horas:12,topicos:10},program:0,flash:{},maps:[],read:[],checks:{},schedule:{},last:null,session:null}}
+function ex(){return db.exams.find(e=>e.id===db.active)||db.exams[0]}function st(){let s=db.states[ex().id]||(db.states[ex().id]=blank());for(const [k,v] of Object.entries(blank()))if(s[k]==null)s[k]=v;return s}// IndexedDB: uma transação atômica por gravação, sem a cota de 5 MB do localStorage.
+const STORE_DB='concursos-welida-indexeddb', STORE='dados', STORE_KEY='estado';
+function openStorage(){return new Promise((resolve,reject)=>{let r;try{r=indexedDB.open(STORE_DB,1)}catch(e){reject(e);return}r.onupgradeneeded=()=>{if(!r.result.objectStoreNames.contains(STORE))r.result.createObjectStore(STORE)};r.onsuccess=()=>resolve(r.result);r.onerror=()=>reject(r.error);r.onblocked=()=>reject(Error('Banco bloqueado por outra aba. Feche as outras abas e recarregue.'))})}
+function readStorage(){return new Promise((resolve,reject)=>{const tx=storageDB.transaction(STORE,'readonly'),r=tx.objectStore(STORE).get(STORE_KEY);r.onsuccess=()=>resolve(r.result);r.onerror=()=>reject(r.error);tx.onabort=()=>reject(tx.error||Error('Leitura interrompida'))})}
+function persist(value){return new Promise((resolve,reject)=>{try{if(storageMode==='legacy'){localStorage.setItem(KEY,JSON.stringify(value));resolve();return}if(storageMode!=='indexeddb'||!storageDB)throw Error('Armazenamento indisponível. Abra o site em uma aba normal, de preferência via HTTPS.');const tx=storageDB.transaction(STORE,'readwrite');tx.oncomplete=()=>resolve();tx.onerror=()=>reject(tx.error||Error('Falha na gravação'));tx.onabort=()=>reject(tx.error||Error('Gravação interrompida'));tx.objectStore(STORE).put(value,STORE_KEY)}catch(e){reject(e)}})}
+function storageMessage(e){return e?.name==='QuotaExceededError'||/quota/i.test(e?.message||'')?'Espaço insuficiente neste navegador. Exporte o backup, confira o espaço disponível e abra o site publicado via HTTPS; não apague seus dados.':(e?.message||String(e))}
+function storageBanner(){return storageMode==='indexeddb'?'<div class="note"><b>IndexedDB ativo.</b> Banco de dados local para grandes coleções. O limite depende do navegador e do espaço disponível. Faça backups periódicos.</div>':'<div class="note"><b>Atenção: IndexedDB indisponível.</b> '+esc(storageError)+' O modo alternativo localStorage tem capacidade limitada. Para importar grandes pacotes, abra o site publicado em uma aba normal (HTTPS).</div>'}
+function save(){if(storageBusy)return Promise.resolve(false);return persist(db).then(()=>true,e=>{toast('Não foi possível salvar: '+storageMessage(e)+' Exporte o backup.');return false})}
+function blockStorage(text){storageBusy=true;const el=document.createElement('div');el.id='storageOverlay';el.setAttribute('role','status');el.style.cssText='position:fixed;inset:0;z-index:99999;background:#14243bc9;display:grid;place-items:center;padding:24px';const box=document.createElement('div');box.className='card';box.style.maxWidth='440px';box.textContent=text;el.append(box);document.body.append(el);document.querySelectorAll('body > :not(#storageOverlay):not(script)').forEach(e=>{if(!e.inert){e.inert=true;e.dataset.storageInert='1'}})}
+function unblockStorage(){storageBusy=false;document.getElementById('storageOverlay')?.remove();document.querySelectorAll('[data-storage-inert]').forEach(e=>{e.inert=false;delete e.dataset.storageInert})}
+async function initializeStorage(){blockStorage('Abrindo banco de dados local…');let legacy=null;try{const raw=localStorage.getItem(KEY);if(raw)legacy=JSON.parse(raw)}catch{}try{storageDB=await openStorage();storageMode='indexeddb';storageDB.onversionchange=()=>{storageDB.close();storageMode='unavailable';storageError='Banco alterado em outra aba. Recarregue.';toast(storageError)};const stored=await readStorage();if(stored){db=stored}else{db=legacy||fresh();await persist(db)}// manter o antigo localStorage intacto como cópia de segurança da migração
+}catch(e){storageError=storageMessage(e);storageMode='legacy';db=legacy||fresh();try{const test=KEY+'-probe';localStorage.setItem(test,'1');localStorage.removeItem(test)}catch{storageMode='unavailable'}}finally{unblockStorage()}render();if(storageMode!=='indexeddb')toast('IndexedDB indisponível. Use uma aba normal para coleções grandes.');setInterval(tick,1000);checkUpdates()}
+function toast(t){$('toast').textContent=t;$('toast').hidden=false;clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('toast').hidden=true,3500)}function topics(){return ex().disciplinas.flatMap(d=>d.topicos.map(t=>({...t,disciplina:d.id,discNome:d.nome,bloco:d.bloco})))}function tp(id){return st().topics[id]||(st().topics[id]={status:'none',notes:'',theory:'',last:'',updated:false})}function topic(id){return topics().find(t=>t.id===id)}function disc(id){return ex().disciplinas.find(d=>d.id===id)}function prog(ts){return pct(ts.filter(t=>tp(t.id).status==='done').length,ts.length)}function record(type,mins=0,d=''){st().logs.push({date:today(),type,mins,disc:d});save()}function download(name,obj,type='application/json'){let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([typeof obj==='string'?obj:JSON.stringify(obj,null,2)],{type}));a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}function readFile(accept,fn){let f=$('file');f.accept=accept;f.value='';f.onchange=async()=>{if(f.files[0])try{await fn(await f.files[0].text(),f.files[0].name)}catch(e){toast('Erro: '+e.message)}};f.click()}function modal(title,body,full=false){let m=$('modal');m.className=full?'full':'';m.innerHTML=`<div class="row between"><h2>${esc(title)}</h2><button onclick="closeModal()">✕</button></div>${body}`;if(!m.open)m.showModal()}function closeModal(){$('modal').close()}function field(id,label,value='',type='text'){return `<label for="${id}">${label}</label><input id="${id}" type="${type}" value="${esc(value)}" style="width:100%">`}function area(id,label,value=''){return `<label for="${id}">${label}</label><textarea id="${id}">${esc(value)}</textarea>`}function ring(n){return `<div class="ring" style="--n:${n}"><b>${n}%</b></div>`}function bar(n){return `<div class="bar"><i style="width:${Math.max(0,Math.min(100,n))}%"></i></div>`}function opt(v,l,sel){return `<option value="${esc(v)}" ${String(v)===String(sel)?'selected':''}>${esc(l)}</option>`}function button(text,action,cls=''){return `<button class="${cls}" onclick="${action}">${text}</button>`}function section(title,sub=''){return `<h1>${title}</h1><p class="muted">${sub}</p>`}function empty(text){return `<div class="empty">${esc(text)}</div>`}function metric(label,n,sub=''){return `<div class="card metric"><small>${label}</small><b>${n}</b><small>${sub}</small></div>`}function codeid(x){return encodeURIComponent(String(x)).replace(/'/g,'%27')}function idarg(x){return `'${codeid(x)}'`}function un(x){return decodeURIComponent(x)}
+const nav=[['home','⌂','Visão geral'],['edital','▤','Edital verticalizado'],['questions','◉','Banco de questões'],['sim','◷','Simulados'],['flash','▣','Flashcards'],['review','↻','Revisões'],['maps','◇','Mapas mentais'],['sources','◎','Fontes e atualizações'],['errors','!','Caderno de erros'],['plan','▦','Ciclo de estudos'],['calendar','▧','Calendário'],['package','⇧','Importar pacote completo'],['config','⚙','Configurações']];const mobileNav=['home','edital','questions','sim'];function go(p){page=p;if(p==='questions'&&!revealed)qstart=Date.now();render();window.scrollTo(0,0)}function navs(){ $('nav').innerHTML=nav.map(([id,ic,name])=>`<button class="${page===id?'active':''}" onclick="go('${id}')"><span>${ic}</span>${name}</button>`).join('');$('bottom').innerHTML=nav.filter(n=>mobileNav.includes(n[0])).map(([id,ic,name])=>`<button class="${page===id?'active':''}" onclick="go('${id}')"><span>${ic}</span>${name.split(' ')[0]}</button>`).join('')+`<button onclick="modal('Mais módulos',document.getElementById('nav').innerHTML.replaceAll('go(','closeModal();go('))"><span>☰</span>Mais</button>`;$('examSelect').innerHTML=db.exams.map(e=>opt(e.id,e.meta.nome,ex().id)).join('');document.documentElement.dataset.theme=db.theme;$('theme').textContent=db.theme==='dark'?'☀ Claro':'◐ Escuro'}function render(){let opened=[...document.querySelectorAll('details.discipline[open]')].map(x=>x.dataset.disc);navs();let fn={home:home,edital:edital,questions:questions,sim:sim,flash:flash,review:review,maps:maps,sources:sources,errors:errors,plan:plan,calendar:calendar,config:config,package:packageScreen,search:searchPage}[page]||home;$('content').innerHTML=fn();if(page==='edital')document.querySelectorAll('details.discipline').forEach(x=>{if(opened.includes(x.dataset.disc))x.open=true});if(page==='maps')drawMap();if(page==='sim')tick();if(page==='plan')tick()}
+$('examSelect').onchange=e=>{db.active=e.target.value;filter={status:'all',block:'all',search:''};qf={block:'all',disc:[],topic:'all',tab:'all',search:'',book:'all'};qi=0;selected='';revealed=false;flashId=null;flashFilter='all';flashTopic='all';pomo=null;save();go('home')};$('theme').onclick=()=>{db.theme=db.theme==='dark'?'light':'dark';save();navs()};$('global').onkeydown=e=>{if(e.key==='Enter')go('search')};
+function attempts(){return st().attempts}function accuracy(a){return pct(a.filter(x=>x.correct).length,a.length)}function due(){return st().reviews.filter(r=>!r.done&&r.date<=today())}function days(){return Math.max(0,Math.ceil((new Date(ex().meta.prova+'T00:00:00')-new Date(today()+'T00:00:00'))/86400000))}function streak(){let set=new Set(st().logs.map(x=>x.date)),n=0,i=set.has(today())?0:1;while(set.has(dateadd(-i))){n++;i++}return n}function week(){return st().logs.filter(x=>x.date>=dateadd(-6))}function chart(data){let w=600,h=178,px=i=>36+(data.length<2?260:i/(data.length-1)*540),py=y=>150-y*1.25;return `<svg class="chart" viewBox="0 0 ${w} ${h}" role="img" aria-label="Evolução de acertos">${[0,25,50,75,100].map(y=>`<line x1="34" y1="${py(y)}" x2="580" y2="${py(y)}" stroke="var(--line)"/><text x="0" y="${py(y)+4}">${y}%</text>`).join('')}<line x1="34" x2="580" y1="${py(ex().meta.corte)}" y2="${py(ex().meta.corte)}" stroke="var(--red)" stroke-dasharray="5 4"/><line x1="34" x2="580" y1="${py(st().goals.acertos)}" y2="${py(st().goals.acertos)}" stroke="var(--accent)" stroke-dasharray="5 4"/>${data.length?`<polyline points="${data.map((x,i)=>px(i)+','+py(x.y)).join(' ')}" fill="none" stroke="var(--blue)" stroke-width="3"/>${data.map((x,i)=>`<circle cx="${px(i)}" cy="${py(x.y)}" r="4" fill="var(--blue)"/><text text-anchor="middle" x="${px(i)}" y="170">${esc(x.label)}</text>`).join('')}`:'<text x="300" y="85" text-anchor="middle">Sem dados ainda</text>'}</svg><small>— Acertos · <span class="bad">- - Corte ${ex().meta.corte}%</span> · <span style="color:var(--accent)">- - Meta ${st().goals.acertos}%</span></small>`}function home(){let e=ex(),s=st(),a=attempts(),t=topics(),p=e.programas[s.program],unread=e.atualizacoes.filter(x=>!s.read.includes(x.id));return section('Visão geral','Residência e concursos • seu espaço de preparação')+`<div class="hero"><div><small>SEU PRÓXIMO OBJETIVO</small><h2>Constância hoje, aprovação amanhã.</h2><p>${esc(e.meta.nome)} · ${esc(p?.nome||e.meta.area)}</p>${button('Continuar de onde parei →','resume()')}</div><div class="count"><strong>${days()}</strong><small>dias até a prova<br>${fmt(e.meta.prova)}</small></div></div>${unread.length?`<div class="note" style="margin-top:14px">${unread.length} novidade(s) do edital ou fontes. ${button('Consultar','go(\'sources\')')}</div>`:''}<div class="grid metrics">${metric('Simulados realizados',s.results.length)}${metric('Aproveitamento',accuracy(a)+'%','Todas as tentativas')}${metric('Questões certas',a.filter(x=>x.correct).length)}${metric('Questões erradas',a.filter(x=>!x.correct).length)}${metric('Edital concluído',prog(t)+'%',`${t.filter(x=>tp(x.id).status==='done').length}/${t.length} tópicos`)}${metric('Revisões pendentes',due().length,'Hoje e atrasadas')}</div><div class="grid mobileone">${['B','E'].map(b=>{let ts=t.filter(x=>x.bloco===b);return `<div class="card row between"><div style="flex:1"><h3>${bl(b)}</h3><small>${ts.filter(x=>tp(x.id).status==='done').length} de ${ts.length} tópicos</small>${bar(prog(ts))}</div>${ring(prog(ts))}</div>`}).join('')}</div><div class="grid mobileone"><div class="card"><h2>Evolução por simulado</h2>${chart(s.results.slice(-8).map((r,i)=>({y:r.score,label:'#'+(s.results.length-Math.min(8,s.results.length)+i+1)})))}</div><div class="card"><h2>Acertos por semana</h2>${chart(Array.from({length:5},(_,i)=>{let end=dateadd(-(4-i)*7),start=dateadd(-(4-i)*7-6),ar=a.filter(x=>x.date>=start&&x.date<=end);return {label:fmt(end).slice(0,5),y:accuracy(ar),count:ar.length}}).filter(x=>x.count))}</div></div><div class="grid metrics">${metric('Sequência de estudos',streak()+' dias')}${metric('Horas nos últimos 7 dias',(week().reduce((a,x)=>a+x.mins,0)/60).toFixed(1)+'h')}${metric('Nível '+(1+Math.floor(s.logs.length/20)),s.logs.length>=20?'Medalha de constância':'Primeiros passos')}</div><div class="card"><div class="row between"><h2>Sobre o edital</h2>${button('Editar','editMeta()')}</div><div class="grid mobileone"><div><b>${esc(e.meta.edital)}</b><p>${esc(e.meta.orgao)} · ${esc(e.meta.banca)} · ${esc(e.meta.area)}</p><p>${esc(e.meta.fase)}. ${e.meta.questoes} questões, ${e.meta.minutos/60}h, corte de ${e.meta.corte}%. Até quatro alternativas neste edital.</p><p>Taxa ${money(e.meta.taxa)} · Bolsa ${money(e.meta.bolsa)} · Auxílio ${money(e.meta.moradia)}<br>${esc(e.meta.carga)}</p></div><div><label>Programa / ênfase (não altera o conteúdo)</label><select style="width:100%" onchange="st().program=+this.value;save();render()">${e.programas.map((p,i)=>opt(i,p.nome+' · '+p.vagas+' vagas',s.program)).join('')}</select><p class="muted" style="margin-top:10px">${e.programas.reduce((a,p)=>a+Number(p.vagas),0)} vagas informadas · disciplinas prioritárias destacadas no edital.</p>${button('Calendário completo',"go('calendar')")}</div></div></div>`}function resume(){let s=st();if(s.session){go('sim');return}if(s.last?.type==='q'){qf={block:'all',disc:[],topic:'all',tab:'all',search:'',book:'all'};qi=Math.max(0,qList().findIndex(q=>q.id===s.last.id));resetQ();go('questions')}else if(s.last?.type==='topic'){go('edital');openTopic(codeid(s.last.id))}else go('edital')}
+function editMeta(){modal('Editar dados do edital',area('metaJson','Dados (JSON)',JSON.stringify(ex().meta,null,2))+button('Salvar','saveMeta()','primary'))}function saveMeta(){try{let m=JSON.parse($('metaJson').value);if(!m.nome||!m.prova||!Number.isFinite(+m.questoes)||!Number.isFinite(+m.corte))throw Error('Campos obrigatórios inválidos');ex().meta=m;save();closeModal();render()}catch(e){toast(e.message)}}
+const statuses={none:'Não estudado',doing:'Estudando',done:'Estudado/Dominado',review:'Revisão'};function schedule(id){for(let n of [1,7,30]){let date=dateadd(n);if(!st().reviews.some(r=>r.topic===id&&r.date===date&&!r.done))st().reviews.push({id:uid(),topic:id,date,kind:'Estudo',done:false})}}function setStatus(id,v){id=un(id);let old=tp(id).status;tp(id).status=v;if(v==='done'&&old!=='done'){tp(id).last=today();record('topic',0,topic(id)?.disciplina);if(confirm('Agendar revisões em 24h, 7 e 30 dias?'))schedule(id)}st().last={type:'topic',id};save();render()}function edital(){let ts=topics(),s=st(),p=ex().programas[s.program],f=filter;let match=t=>(f.block==='all'||t.bloco===f.block)&&(f.status==='all'||tp(t.id).status===f.status)&&(`${t.id} ${t.texto} ${t.discNome}`.toLowerCase().includes(f.search.toLowerCase()));return section('Edital verticalizado','Acompanhe cada item do conteúdo programático, com a numeração original.')+`<div class="card row between"><div><h2>${ts.filter(t=>tp(t.id).status==='done').length}/${ts.length} tópicos dominados</h2><small>${Object.entries(statuses).map(([k,v])=>`${ts.filter(t=>tp(t.id).status===k).length} ${v.toLowerCase()}`).join(' · ')}</small></div>${ring(prog(ts))}</div><div class="toolbar"><input id="topicSearch" placeholder="Buscar matéria ou tópico" value="${esc(f.search)}" oninput="filter.search=this.value;renderKeep('topicSearch')"><select onchange="filter.status=this.value;render()">${opt('all','Todos os status',f.status)}${Object.entries(statuses).map(([k,v])=>opt(k,v,f.status)).join('')}</select><select onchange="filter.block=this.value;render()">${opt('all','Todos os blocos',f.block)}${opt('B','Básicos',f.block)}${opt('E','Específicos',f.block)}</select>${button('Expandir tudo',"document.querySelectorAll('details.discipline').forEach(x=>x.open=true)")}${button('Recolher tudo',"document.querySelectorAll('details.discipline').forEach(x=>x.open=false)")}</div>${['B','E'].filter(b=>f.block==='all'||b===f.block).map(b=>`<div class="row between"><h2>${bl(b)}</h2><span class="badge">${prog(ts.filter(t=>t.bloco===b))}%</span></div>${ex().disciplinas.filter(d=>d.bloco===b&&d.topicos.some(t=>match({...t,discNome:d.nome,bloco:b}))).map(d=>`<details class="card discipline" data-disc="${esc(d.id)}" ${f.search||f.status!=='all'?'open':''}><summary><div style="flex:1"><b>${esc(d.nome)}</b> ${p?.prioridades?.includes(d.id)?'<span class="badge">Ênfase</span>':''}<br><small>${d.topicos.filter(t=>tp(t.id).status==='done').length}/${d.topicos.length} dominados · ${d.topicos.filter(t=>tp(t.id).status==='doing').length} estudando · ${d.topicos.filter(t=>tp(t.id).status==='review').length} revisão</small>${bar(prog(d.topicos))}</div><b>${prog(d.topicos)}%</b></summary>${d.topicos.filter(t=>match({...t,discNome:d.nome,bloco:b})).map(t=>{let a=tp(t.id),id=idarg(t.id);return `<div class="topic ${a.status==='done'?'done':''}"><div class="row" style="align-items:flex-start"><input aria-label="Concluir tópico ${esc(t.id)}" type="checkbox" ${a.status==='done'?'checked':''} onchange="setStatus(${id},this.checked?'done':'none')"><div class="topictext"><b>${esc(t.id)}</b> ${esc(t.texto)} ${a.updated?'<span class="badge">Atualizado</span>':''} ${a.contentNew?'<span class="badge new-content">Conteúdo novo</span>':''}</div></div><div class="row actions"><select onchange="setStatus(${id},this.value)">${Object.entries(statuses).map(([k,v])=>opt(k,v,a.status)).join('')}</select>${button('Estudar teoria',`openTopic(${id})`)}${button('Questões ('+ex().questoes.filter(q=>q.topico===t.id).length+')',`topicQuestions(${id})`)}<small>Última revisão: ${fmt(a.last)} ${a.notes?'· Com anotações':''}</small></div></div>`}).join('')}</details>`).join('')}`).join('')}`}
+function renderKeep(id){let input=$(id),pos=input.selectionStart,open=[...document.querySelectorAll('details.discipline')].map(x=>x.open);render();let n=$(id);n.focus();n.setSelectionRange(pos,pos)}function mdPreview(v){return esc(v).split('\n').map(l=>{if(/^#{1,3} /.test(l)){let n=l.match(/^#+/)[0].length;return '<h'+n+'>'+l.slice(n+1)+'</h'+n+'>'}return '<div>'+l.replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>').replace(/^[-*] /,'• ')+'</div>'}).join('')}function openTopic(id){id=un(id);let t=topic(id),a=tp(id);if(!t)return;st().last={type:'topic',id};save();modal(`${t.id} · ${t.discNome}`,`<p>${esc(t.texto)}</p><div class="note">Teoria pessoal: adicione seu material ou importe um pacote JSON. Conteúdo não preenchido automaticamente.</div>${a.theory?`<details open><summary>Resumos do tópico · Leitura da teoria</summary><div class="md">${mdPreview(a.theory)}</div></details>`:''}${a.contentNew?'<p><span class="badge new-content">Conteúdo novo</span></p>':''}${area('theory','Teoria e resumos (Markdown)',a.theory)}${area('notes','Anotações pessoais (Markdown)',a.notes)}<div class="row">${button('Salvar material',`saveTopic(${idarg(id)})`,'primary')}${button('Concluir tópico',`saveTopic(${idarg(id)});setStatus(${idarg(id)},'done')`)}${button('Registrar 15 min',`record('study',15,'${t.disciplina}');toast('15 minutos registrados')`)}</div>`,true)}function saveTopic(id){let a=tp(un(id));a.theory=$('theory').value;a.contentNew=false;a.notes=$('notes').value;if(a.status==='none')a.status='doing';record('study',0,topic(un(id))?.disciplina);closeModal();render();toast('Material salvo')}
+function topicQuestions(id){qf={block:'all',disc:[],topic:un(id),tab:'all',search:'',book:'all'};qi=0;resetQ();go('questions')}function latest(id){return [...attempts()].reverse().find(a=>a.qid===id)}function qList(){let f=qf,s=st();return ex().questoes.filter(q=>(f.block==='all'||q.bloco===f.block)&&(!f.disc.length||f.disc.includes(q.disciplina))&&(f.topic==='all'||q.topico===f.topic)&&(f.book==='all'||s.books.find(b=>b.id===f.book)?.ids.includes(q.id))&&(!f.search||(`${q.enunciado} ${q.topico}`).toLowerCase().includes(f.search.toLowerCase()))&&({all:true,new:!latest(q.id),answered:!!latest(q.id),wrong:latest(q.id)?.correct===false,right:latest(q.id)?.correct===true,fav:s.favorites.includes(q.id)}[f.tab]))}function resetQ(){selected='';revealed=false;qstart=Date.now()}function changeQ(){qi=0;resetQ();render()}function qmove(n){let list=qList(),removed=revealed&&activeQ&&!list.some(q=>q.id===activeQ.id);qi=Math.max(0,Math.min(list.length-1,qi+n-(removed&&n>0?1:0)));resetQ();render()}function qSelect(v){selected=v;if(!qhide)correctQ();else render()}function addAttempt(q,answer,seconds,origin='bank'){let correct=answer===q.gabarito;attempts().push({qid:q.id,answer,correct,seconds,date:today(),disc:q.disciplina,topic:q.topico,block:q.bloco,origin});if(!correct){st().errors[q.id] ||= {reason:'',note:''};let ar=attempts().filter(x=>x.topic===q.topico);if(ar.length>=2&&accuracy(ar)<60&&!st().reviews.some(r=>r.topic===q.topico&&!r.done&&r.kind==='Erros'))st().reviews.push({id:uid(),topic:q.topico,date:today(),kind:'Erros',done:false})}record('question',origin==='bank'?seconds/60:0,q.disciplina);return correct}let activeQ=null;function correctQ(){let q=activeQ||qList()[qi];if(!q||!selected||revealed)return;addAttempt(q,selected,Math.round((Date.now()-qstart)/1000));revealed=true;st().last={type:'q',id:q.id};save();render()}function toggleFav(id){id=un(id);let a=st().favorites,i=a.indexOf(id);i<0?a.push(id):a.splice(i,1);save();render()}function questionNote(id){id=un(id);modal('Anotações da questão',area('qn','Sua anotação',st().qnotes[id])+button('Salvar',`st().qnotes[un(${idarg(id)})]=$('qn').value;save();closeModal();render()`,'primary'))}function report(id){id=un(id);modal('Reportar erro (registro local)',area('rp','Descreva o problema')+button('Registrar',`st().reports.push({qid:un(${idarg(id)}),text:$('rp').value,date:today()});save();closeModal();toast('Relato registrado localmente')`,'primary'))}function options(q,sel,show,handler){return `<div class="options">${q.alternativas.map((a,i)=>{let l=letters[i];return `<button ${show?'disabled':''} class="option ${l===sel?'selected':''} ${show&&l===q.gabarito?'right':''} ${show&&l===sel&&l!==q.gabarito?'wrong':''}" onclick="${handler}('${l}')"><span class="letter">${l}</span>${esc(a)}</button>`}).join('')}</div>`}function questions(){let e=ex(),s=st(),list=qList(),q=revealed&&activeQ?activeQ:list[Math.min(qi,list.length-1)];activeQ=q;if(q&&!revealed){s.last={type:'q',id:q.id};save()}let block=e.questoes.filter(q=>qf.block==='all'||q.bloco===qf.block),ds=block.filter(q=>!qf.disc.length||qf.disc.includes(q.disciplina)),ts=ds.filter(q=>qf.topic==='all'||q.topico===qf.topic);return section('Banco de questões','Treine com questões importadas e acompanhe seus resultados.')+`<div class="note">As questões com selo Exemplo são fictícias, não são questões oficiais da IADES.</div><div class="card" style="margin-top:12px"><div class="row between"><b>Banco ${e.questoes.length} → Bloco ${block.length} → Disciplinas ${ds.length} → Tópico ${ts.length} → Seu bloco ${list.length}</b><div class="row">${button('Importar','importQuestions()')}${button('Nova questão','newQuestion()','primary')}${button('Meu desempenho','performance()')}</div></div><div class="toolbar"><select onchange="qf.block=this.value;qf.disc=[];qf.topic='all';changeQ()">${opt('all','Todos os blocos',qf.block)}${opt('B','Básicos',qf.block)}${opt('E','Específicos',qf.block)}</select><select onchange="qf.topic=this.value;changeQ()">${opt('all','Todos os tópicos',qf.topic)}${topics().filter(t=>(qf.block==='all'||t.bloco===qf.block)&&(!qf.disc.length||qf.disc.includes(t.disciplina))).map(t=>opt(t.id,t.id+' '+t.texto.slice(0,55),qf.topic)).join('')}</select><select onchange="qf.book=this.value;changeQ()">${opt('all','Todos os cadernos',qf.book)}${s.books.map(b=>opt(b.id,b.name,qf.book)).join('')}</select>${button('Salvar caderno','saveBook()')}</div><details><summary>Selecionar disciplinas (${qf.disc.length||'todas'})</summary><div class="grid mobileone">${e.disciplinas.filter(d=>qf.block==='all'||d.bloco===qf.block).map(d=>`<label><input type="checkbox" ${qf.disc.includes(d.id)?'checked':''} onchange="toggleDisc('${d.id}',this.checked)"> ${esc(d.nome)} (${d.topicos.length} tópicos · ${e.questoes.filter(q=>q.disciplina===d.id).length} questões)</label>`).join('')}</div></details><div class="toolbar">${Object.entries({all:'Todas',new:'Não respondidas',answered:'Respondidas',wrong:'Que errei',right:'Que acertei',fav:'Favoritas'}).map(([k,v])=>button(v,`qf.tab='${k}';changeQ()`,qf.tab===k?'subtle':'')).join('')}</div></div>${q?`<div class="card" style="margin-top:14px"><div class="row between"><small>Questão ${Math.min(qi+1,list.length||1)} / ${list.length||1} · ${esc(disc(q.disciplina)?.nome||q.disciplina)} · ${esc(q.topico)}</small><div class="row">${q.exemplo?'<span class="badge">Exemplo fictício</span>':''}${button(s.favorites.includes(q.id)?'★ Favorita':'☆ Favoritar',`toggleFav(${idarg(q.id)})`)}</div></div><h2 style="margin-top:15px">${esc(q.enunciado)}</h2><small>${esc(q.banca)} · ${esc(q.ano)} ${q.fonte?`· <a href="${safeurl(q.fonte)}" target="_blank" rel="noopener">Fonte</a>`:''}</small>${options(q,selected,revealed,'qSelect')}${revealed?`<div class="note"><b class="${selected===q.gabarito?'good':'bad'}">${selected===q.gabarito?'Correto!':'Incorreto. Gabarito: '+q.gabarito}</b><p>${esc(q.comentario)}</p></div>`:qhide?button('Corrigir quando estiver pronto','correctQ()','primary'):''}<div class="toolbar">${button('← Anterior','qmove(-1)')}${button('Próxima →','qmove(1)','primary')}${button('Anotar',`questionNote(${idarg(q.id)})`)}${button('Reportar erro',`report(${idarg(q.id)})`)}</div><div class="row"><label><input type="checkbox" ${qhide?'checked':''} onchange="qhide=this.checked;render()"> Corrigir só ao clicar</label><label><input type="checkbox" ${qclock?'checked':''} onchange="qclock=this.checked;render()"> Cronômetro</label><span id="qtime"></span></div></div>`:empty('Nenhuma questão neste filtro. Importe ou cadastre novas questões.')}`}
+function toggleDisc(id,v){if(v)qf.disc.push(id);else qf.disc=qf.disc.filter(x=>x!==id);qf.topic='all';changeQ()}function saveBook(){let name=prompt('Nome do caderno');if(name){st().books.push({id:uid(),name,ids:qList().map(q=>q.id)});save();render()}}function csvRows(text){let rows=[],row=[],v='',inQ=false;let first=text.replace(/^\ufeff/,'').split(/\r?\n/)[0],sep=first.includes(';')&&!first.includes(',')?';':',';text=text.replace(/^\ufeff/,'');for(let i=0;i<text.length;i++){let c=text[i];if(c==='"'){if(inQ&&text[i+1]==='"'){v+='"';i++}else inQ=!inQ}else if(c===sep&&!inQ){row.push(v);v=''}else if(c==='\n'&&!inQ){row.push(v.replace(/\r$/,''));rows.push(row);row=[];v=''}else v+=c}if(v||row.length){row.push(v);rows.push(row)}let head=rows.shift();return rows.filter(r=>r.some(Boolean)).map(r=>Object.fromEntries(head.map((h,i)=>[h.trim(),r[i]??''])))}function normalizeQ(q){let a=q.alternativas||Array.from(letters,l=>q[l]).filter(Boolean),t=topic(String(q.topico)),g=String(q.gabarito||'').toUpperCase();if(!q.enunciado||a.length<2||a.length>5||!letters.slice(0,a.length).includes(g)||!t)throw Error('Questão inválida: confira enunciado, alternativas, gabarito e tópico '+q.topico);return {...q,id:String(q.id||uid()),alternativas:a.map(String),gabarito:g,topico:t.id,disciplina:t.disciplina,bloco:t.bloco,exemplo:q.exemplo===true||q.exemplo==='true'}}function merge(arr,items){for(let x of items){let i=arr.findIndex(y=>y.id===x.id);i<0?arr.push(x):arr.splice(i,1,x)}}function importQuestions(){readFile('.json,.csv', (raw,name)=>{let v=name.endsWith('.csv')?csvRows(raw):JSON.parse(raw);v=v.questoes||v;let items=v.map(normalizeQ);merge(ex().questoes,items);save();changeQ();toast(items.length+' questões importadas')})}function newQuestion(){modal('Cadastrar questão',field('stem','Enunciado')+`<label>Tópico</label><select id="qt">${topics().map(t=>opt(t.id,t.id+' '+t.discNome,'')).join('')}</select>`+Array.from(letters,l=>field('alt'+l,'Alternativa '+l)).join('')+field('key','Gabarito (A–E)','A')+area('comment','Comentário')+field('bank','Banca')+field('year','Ano','2027')+field('source','Fonte / link')+button('Salvar','saveQuestion()','primary'))}function saveQuestion(){try{let q=normalizeQ({enunciado:$('stem').value,topico:$('qt').value,alternativas:Array.from(letters,l=>$('alt'+l).value).filter(Boolean),gabarito:$('key').value,comentario:$('comment').value,banca:$('bank').value,ano:$('year').value,fonte:$('source').value});ex().questoes.push(q);save();closeModal();changeQ();toast('Questão cadastrada')}catch(e){toast(e.message)}}function statsTable(a){return `<div class="tablewrap"><table><thead><tr><th>Área / disciplina / tópico</th><th>Respondidas</th><th>Acertos</th></tr></thead><tbody>${['B','E'].map(b=>{let x=a.filter(r=>r.block===b);return `<tr><td><b>${bl(b)}</b></td><td>${x.length}</td><td>${accuracy(x)}%</td></tr>`}).join('')}${ex().disciplinas.map(d=>{let x=a.filter(r=>r.disc===d.id);return `<tr><td>${esc(d.nome)}</td><td>${x.length}</td><td class="${x.length&&accuracy(x)<60?'bad':''}">${x.length?accuracy(x)+'%':'—'}</td></tr>`}).join('')}${topics().filter(t=>a.some(r=>r.topic===t.id)).map(t=>{let x=a.filter(r=>r.topic===t.id);return `<tr><td>${esc(t.id)} · ${esc(t.texto.slice(0,55))}</td><td>${x.length}</td><td>${accuracy(x)}%</td></tr>`}).join('')}</tbody></table></div>`}function performance(){let a=attempts();modal('Meu desempenho',`<div class="grid">${metric('Aproveitamento',accuracy(a)+'%')}${metric('Tempo médio',a.length?Math.round(a.reduce((n,x)=>n+x.seconds,0)/a.length)+' s':'—')}</div>${statsTable(a)}<p class="muted">Pontos fracos: linhas abaixo de 60% com tentativas registradas.</p>`,true)}
+function sim(){let e=ex(),s=st(),r=s.session;if(r){let q=e.questoes.find(x=>x.id===r.ids[r.index]);if(!q){s.session=null;save();return sim()}return section('Simulado em andamento',esc(r.name))+`<div class="card row between"><b>Questão ${r.index+1} de ${r.ids.length}</b><b id="simtime">--:--</b>${button('Finalizar prova','finishSim()','primary')}</div><div class="grid mobileone" style="grid-template-columns:minmax(0,2fr) minmax(0,1fr)"><div class="card"><small>${esc(disc(q.disciplina)?.nome)} · ${esc(q.topico)} ${q.exemplo?'· Exemplo fictício':''}</small><h2>${esc(q.enunciado)}</h2>${options(q,r.answers[q.id],false,'simAnswer')}<div class="toolbar">${button('← Anterior','simMove(-1)')}${button('Próxima →','simMove(1)','primary')}${button(r.flags.includes(q.id)?'Desmarcar revisão':'⚑ Marcar para revisão','simFlag()')}</div></div><div class="card"><h3>Mapa de questões</h3><p class="muted">${Object.keys(r.answers).length}/${r.ids.length} respondidas</p><div class="mapgrid">${r.ids.map((id,i)=>`<button class="${r.answers[id]?'answered':''} ${r.flags.includes(id)?'flagged':''} ${i===r.index?'current':''}" onclick="simJump(${i})">${i+1}</button>`).join('')}</div></div></div>`}return section('Simulados','Treine no formato da prova, com cronômetro e resultado detalhado.')+`<div class="hero"><div><small>MODELO OFICIAL • DISTRIBUIÇÃO ESTIMADA</small><h2>${e.meta.questoes} questões · ${e.meta.minutos/60} horas</h2><p>Corte: ${e.meta.corte}% · ${e.meta.basicos} básicos + ${e.meta.questoes-e.meta.basicos} específicos (estimativa editável)</p>${button('Iniciar simulado padrão','standardSim()') }</div></div><div class="toolbar">${button('Criar simulado personalizado','customSim()','primary')}${button('Ajustar proporção','editMeta()')}${button('Importar simulados','importSim()')}</div><div class="note">Banco atual: ${e.questoes.length} questões. O simulado padrão exige questões distintas suficientes de cada bloco com quatro alternativas; não repete itens para completar a prova. Programa: ${esc(e.programas[s.program]?.nome||e.meta.area)}.</div><div class="grid mobileone">${e.simulados.map((x,i)=>{let rr=s.results.filter(z=>z.template===x.id),best=rr.length?Math.max(...rr.map(r=>r.score)):null;return `<div class="card"><div class="row between"><span class="badge">Disponível agora</span><small>#${i+1}</small></div><h2>${esc(x.nome)}</h2><p>${x.questoes.length} questões · ${x.minutos} min ${x.exemplo?'· Demonstração fictícia':''}</p><p>Melhor nota: ${best===null?'—':best+'/100'} ${best===null?'':best>=e.meta.corte?'· Aprovado':'· Abaixo do corte'}</p>${x.participantes!=null?`<p>${esc(x.participantes)} participantes (informado)</p>`:''}<div class="row">${button(rr.length?'Refazer':'Começar',`startTemplate(${idarg(x.id)})`,'primary')}${rr.length?button('Ver resultado',`showResult(${idarg(rr.at(-1).id)})`):''}</div></div>`}).join('')}</div><div class="card"><h2>Histórico de resultados</h2>${s.results.length?s.results.slice().reverse().map(r=>`<div class="topic row between"><div><b>${esc(r.name)}</b><br><small>${fmt(r.date)} · ${r.correct}/${r.ids.length} acertos · ${r.score}%</small></div>${button('Ver resultado',`showResult(${idarg(r.id)})`)}</div>`).join(''):empty('Nenhum simulado concluído.')}</div>`}function shuffle(a){return a.slice().sort(()=>Math.random()-.5)}function startSim(name,ids,min,template){if(!ids.length||!Number.isFinite(+min)||+min<=0){toast('Quantidade ou duração inválida');return}if(new Set(ids).size!==ids.length||ids.some(id=>!ex().questoes.some(q=>q.id===id))){toast('Questões inválidas ou repetidas');return}st().session={name,ids,min:+min,template,index:0,answers:{},flags:[],start:Date.now(),deadline:Date.now()+min*60000};save();go('sim')}function standardSim(){let e=ex(),b=shuffle(e.questoes.filter(q=>q.bloco==='B'&&q.alternativas.length===4)),s=shuffle(e.questoes.filter(q=>q.bloco==='E'&&q.alternativas.length===4)),n=+e.meta.basicos,m=+e.meta.questoes-n;if(n<0||m<0||b.length<n||s.length<m){toast(`Banco insuficiente: ${b.length}/${n} básicos e ${s.length}/${m} específicos com A–D. Importe mais questões.`);return}startSim('Simulado padrão',b.slice(0,n).concat(s.slice(0,m)).map(q=>q.id),e.meta.minutos,'standard')}function startTemplate(id){let x=ex().simulados.find(x=>x.id===un(id));if(x)startSim(x.nome,x.questoes,x.minutos,x.id)}function customSim(){modal('Criar simulado',field('sn','Nome','Simulado personalizado')+field('sq','Quantidade de questões',10,'number')+field('sm','Tempo em minutos',25,'number')+`<label>Selecione disciplinas (nenhuma = todas)</label>${ex().disciplinas.map(d=>`<label><input type="checkbox" class="sd" value="${esc(d.id)}"> ${d.bloco} · ${esc(d.nome)}</label>`).join('')}`+button('Criar e iniciar','createSim()','primary'))}function createSim(){let ds=[...document.querySelectorAll('.sd:checked')].map(x=>x.value),pool=shuffle(ex().questoes.filter(q=>!ds.length||ds.includes(q.disciplina))),n=+$('sq').value,min=+$('sm').value;if(!Number.isInteger(n)||n<1||n>pool.length||min<=0){toast('Quantidade inválida ou banco insuficiente ('+pool.length+')');return}let x={id:uid(),nome:$('sn').value||'Simulado personalizado',questoes:pool.slice(0,n).map(q=>q.id),minutos:min};ex().simulados.push(x);closeModal();startSim(x.nome,x.questoes,min,x.id)}function importSim(){readFile('.json',raw=>{let a=JSON.parse(raw);a=a.simulados||a;if(!Array.isArray(a)||a.some(x=>!x.nome||!Array.isArray(x.questoes)||x.questoes.some(id=>!ex().questoes.some(q=>q.id===id))||!(x.minutos>0)))throw Error('Simulado inválido ou questão não cadastrada');merge(ex().simulados,a.map(x=>({...x,id:x.id||uid()})));save();render()})}function simAnswer(v){let r=st().session;r.answers[r.ids[r.index]]=v;save();render()}function simJump(i){st().session.index=i;save();render()}function simMove(n){let r=st().session;simJump(Math.max(0,Math.min(r.ids.length-1,r.index+n)))}function simFlag(){let r=st().session,id=r.ids[r.index];r.flags=r.flags.includes(id)?r.flags.filter(x=>x!==id):[...r.flags,id];save();render()}function finishSim(force=false){let r=st().session;if(!r||(!force&&!confirm('Finalizar? Questões em branco serão consideradas incorretas.')))return;let sec=Math.max(0,Math.min(r.min*60,Math.round((Date.now()-r.start)/1000))),details=r.ids.map(id=>{let q=ex().questoes.find(x=>x.id===id),answer=r.answers[id]||'',correct=addAttempt(q,answer,0,'sim');return {qid:id,answer,correct,block:q.bloco,disc:q.disciplina,topic:q.topico}}),correct=details.filter(x=>x.correct).length,result={id:uid(),name:r.name,template:r.template,ids:r.ids,details,correct,score:pct(correct,r.ids.length),date:today(),seconds:sec};st().results.push(result);st().session=null;record('sim',sec/60);save();render();showResult(codeid(result.id))}function showResult(id){let r=st().results.find(x=>x.id===un(id));if(!r)return;modal('Resultado · '+r.name,`<div class="grid">${metric('Nota (0–100)',r.score, r.score>=ex().meta.corte?'Aprovado pelo corte':'Abaixo do corte')}${metric('Acertos',r.correct+'/'+r.ids.length,Math.round(r.seconds/60)+' minutos')}</div>${statsTable(r.details)}<h2 style="margin-top:18px">Gabarito comentado</h2>${r.details.map((a,i)=>{let q=ex().questoes.find(x=>x.id===a.qid);if(!q)return '';return `<details class="topic"><summary><span class="${a.correct?'good':'bad'}">${a.correct?'✓':'✗'}</span> ${i+1}. ${esc(q.enunciado)}</summary><p>Sua resposta: ${esc(a.answer||'Em branco')} · Correta: ${esc(q.gabarito)} - ${esc(q.alternativas[letters.indexOf(q.gabarito)])}</p><p>${esc(q.comentario)}</p></details>`}).join('')}`,true)}
+function flashState(id){return st().flash[id]||(st().flash[id]={due:today(),ease:2.5,interval:0,reps:0,seen:0,good:0})}function flash(){let cards=ex().flashcards,available=cards.filter(x=>(flashFilter==='all'||topic(x.topico)?.disciplina===flashFilter)&&(flashTopic==='all'||x.topico===flashTopic)&&flashState(x.id).due<=today()),f=available.find(x=>x.id===flashId)||available[0];flashId=f?.id||null;let seen=cards.reduce((n,c)=>n+flashState(c.id).seen,0),good=cards.reduce((n,c)=>n+flashState(c.id).good,0);return section('Flashcards','Repetição espaçada inspirada no SM-2.')+`<div class="grid metrics">${metric('Cartas para hoje',available.length)}${metric('Total no baralho',cards.length)}${metric('Retenção estimada',seen?pct(good,seen)+'%':'—','Respostas Bom/Fácil')}</div><div class="toolbar"><select onchange="flashFilter=this.value;flashTopic='all';flipped=false;render()">${opt('all','Todas as disciplinas',flashFilter)}${ex().disciplinas.map(d=>opt(d.id,d.bloco+' · '+d.nome,flashFilter)).join('')}</select><select aria-label="Baralho por tópico" onchange="flashTopic=this.value;flipped=false;render()">${opt('all','Todos os tópicos',flashTopic)}${topics().filter(t=>flashFilter==='all'||t.disciplina===flashFilter).map(t=>opt(t.id,t.id+' · '+t.texto.slice(0,65),flashTopic)).join('')}</select>${button('Novo flashcard','newFlash()','primary')}${button('Importar CSV/JSON','importFlash()')}</div>${f?`<div class="card"><small>${esc(f.topico)} · ${flipped?'Verso':'Frente'} ${f.exemplo?'· Exemplo':''}</small><div class="flash" role="button" tabindex="0" onclick="flipped=!flipped;render()" onkeydown="if(event.key==='Enter'){flipped=!flipped;render()}">${esc(flipped?f.verso:f.frente)}</div><p class="muted" style="text-align:center">Clique para virar a carta</p>${flipped?`<div class="row" style="justify-content:center">${[['Errei',0],['Difícil',3],['Bom',4],['Fácil',5]].map(([t,v])=>button(t,`gradeFlash(${v})`,v>=4?'primary':'')).join('')}</div>`:''}</div>`:empty('Nenhuma carta pendente nesse baralho.')}<div class="card" style="margin-top:16px"><h2>Baralhos e próximas revisões</h2>${cards.map(c=>`<div class="topic row between"><div><b>${esc(c.frente)}</b><br><small>${esc(topic(c.topico)?.discNome||c.topico)} · ${fmt(flashState(c.id).due)}</small></div>${button('Editar',`newFlash(${idarg(c.id)})`)}</div>`).join('')||empty('Sem cartas.')}</div>`}function gradeFlash(q){let f=flashState(flashId);f.seen++;if(q>=4)f.good++;if(q<3){f.reps=0;f.interval=1}else{f.reps++;f.interval=f.reps===1?1:f.reps===2?6:Math.max(1,Math.round(f.interval*f.ease));if(q===5)f.interval=Math.max(3,Math.round(f.interval*1.3))}f.ease=Math.max(1.3,f.ease+.1-(5-q)*(.08+(5-q)*.02));f.due=dateadd(f.interval);record('flash');flashId=null;flipped=false;save();render()}function newFlash(id){let f=ex().flashcards.find(c=>c.id===un(id||''));modal('Flashcard',area('ff','Frente',f?.frente)+area('fv','Verso',f?.verso)+`<label>Tópico</label><select id="ft">${topics().map(t=>opt(t.id,t.id+' · '+t.discNome,f?.topico)).join('')}</select><p></p>`+button('Salvar',`saveFlash(${idarg(f?.id||'')})`,'primary'))}function saveFlash(id){let x={id:un(id)||uid(),frente:$('ff').value,verso:$('fv').value,topico:$('ft').value};if(!x.frente||!x.verso){toast('Preencha frente e verso');return}merge(ex().flashcards,[x]);save();closeModal();render()}function importFlash(){readFile('.json,.csv',(raw,name)=>{let a=name.endsWith('.csv')?csvRows(raw):JSON.parse(raw);a=a.flashcards||a;if(!Array.isArray(a)||a.some(x=>!x.frente||!x.verso||!topic(x.topico)))throw Error('Flashcard inválido');merge(ex().flashcards,a.map(x=>({...x,id:x.id||uid()})));save();render()})}
+function review(){let r=st().reviews.filter(x=>!x.done).sort((a,b)=>a.date.localeCompare(b.date)),groups=[['Atrasadas',r.filter(x=>x.date<today())],['Hoje',r.filter(x=>x.date===today())],['Próximos 7 dias',r.filter(x=>x.date>today()&&x.date<=dateadd(7))],['Futuras',r.filter(x=>x.date>dateadd(7))]];return section('Assuntos de revisão','Revisões programadas e pontos fracos do seu banco.')+`<div class="grid metrics">${metric('Atrasadas',groups[0][1].length)}${metric('Hoje',groups[1][1].length)}${metric('Nesta semana',groups[2][1].length)}</div>${groups.map(([name,items])=>`<div class="card" style="margin:12px 0"><h2>${name}</h2>${items.length?items.map(x=>`<div class="topic"><b>${esc(x.topic)} · ${esc(topic(x.topic)?.discNome)}</b><p>${esc(topic(x.topic)?.texto)}<br><small>${fmt(x.date)} · ${esc(x.kind)}</small></p><div class="row">${button('Estudar',`openTopic(${idarg(x.topic)})`)}${button('Concluir',`doneReview(${idarg(x.id)})`,'primary')}${button('Reagendar',`reschedule(${idarg(x.id)})`)}</div></div>`).join(''):empty('Nenhuma revisão.')}</div>`).join('')}`}function doneReview(id){let r=st().reviews.find(x=>x.id===un(id));r.done=true;tp(r.topic).last=today();record('review');render()}function reschedule(id){let r=st().reviews.find(x=>x.id===un(id));let d=prompt('Nova data (AAAA-MM-DD)',r.date);if(d&&/^\d{4}-\d{2}-\d{2}$/.test(d)){r.date=d;save();render()}}
+function errors(){let entries=Object.entries(st().errors);return section('Caderno de erros','Transforme seus erros em revisão ativa.')+`<div class="card"><h2>${entries.length} questões no caderno</h2>${entries.map(([id,e])=>{let q=ex().questoes.find(x=>x.id===id);return q?`<div class="topic"><b>${esc(q.enunciado)}</b><small>${esc(q.topico)} · ${latest(id)?.correct?'Acertou na última tentativa':'Precisa revisar'}</small><div class="row"><select onchange="st().errors[un(${idarg(id)})].reason=this.value;save()">${['','Falta de atenção','Não sabia','Confundi'].map(v=>opt(v,v||'Motivo do erro',e.reason)).join('')}</select>${button('Refazer',`redo(${idarg(id)})`,'primary')}${button('Criar flashcard',`errorFlash(${idarg(id)})`)}</div><textarea placeholder="O que aprendi com este erro?" onchange="st().errors[un(${idarg(id)})].note=this.value;save()">${esc(e.note)}</textarea></div>`:''}).join('')||empty('Os erros aparecem aqui automaticamente.')}</div>`}function redo(id){qf={block:'all',disc:[],topic:'all',tab:'all',search:'',book:'all'};qi=ex().questoes.findIndex(x=>x.id===un(id));resetQ();go('questions')}function errorFlash(id){let q=ex().questoes.find(x=>x.id===un(id));if(!q)return;ex().flashcards.push({id:uid(),frente:q.enunciado,verso:q.alternativas[letters.indexOf(q.gabarito)]+' — '+q.comentario,topico:q.topico});save();toast('Flashcard criado')}
+function ensureMaps(){if(!st().maps.length&&!st().mapsInit){st().mapsInit=true;if(topic('1.2'))st().maps.push({id:'mapdemo',name:'Lei 8.080/1990 · exemplo',topic:'1.2',nodes:[{id:'a',text:'SUS',x:340,y:200,color:'#1953aa'},{id:'b',text:'Universalidade',x:70,y:70,color:'#187f70',parent:'a'},{id:'c',text:'Integralidade',x:600,y:75,color:'#b78326',parent:'a'},{id:'d',text:'Equidade',x:340,y:365,color:'#7957b6',parent:'a'}]});save()}return st().maps}let mapId=null;function currentMap(){let a=ensureMaps();return a.find(x=>x.id===mapId)||a[0]}function maps(){let a=ensureMaps(),m=currentMap();return section('Mapas mentais','Organize ideias, ramificações e conexões por tópico.')+`<div class="toolbar"><select onchange="mapId=this.value;render()">${a.map(x=>opt(x.id,x.name,m?.id)).join('')}</select>${button('Novo mapa','newMap()','primary')}${button('Importar JSON','importMap()')}${m?button('Adicionar nó','newNode()')+button('Exportar PNG','mapPNG()')+button('Exportar JSON',"download('mapa.json',currentMap())") :''}</div>${m?`<div class="card"><div class="row between"><b>${esc(m.name)}</b><div class="row">${button('−','mapZoom=Math.max(.5,mapZoom-.1);drawMap()')}${button('+','mapZoom=Math.min(1.8,mapZoom+.1);drawMap()')}${button('Editar mapa','newMap(true)')}</div></div><p class="muted">Arraste os nós. Dê duplo clique em um nó para editar texto, cor e conexão.</p><div class="mapcanvas"><div class="mapinner" id="mapinner"></div></div></div>`:empty('Crie seu primeiro mapa.')}`}function newMap(edit=false){let m=edit?currentMap():null;modal(edit?'Editar mapa':'Novo mapa',field('mn','Nome',m?.name)+`<label>Tópico</label><select id="mt">${topics().map(t=>opt(t.id,t.id+' '+t.discNome,m?.topic)).join('')}</select><p></p>`+button('Salvar',`saveMap(${edit})`,'primary'))}function saveMap(edit){let m=edit?currentMap():{id:uid(),nodes:[]};m.name=$('mn').value||'Mapa sem título';m.topic=$('mt').value;if(!edit){st().maps.push(m);mapId=m.id}save();closeModal();render()}function importMap(){readFile('.json',raw=>{let m=JSON.parse(raw);if(!m.name||!Array.isArray(m.nodes)||!topic(m.topic))throw Error('Mapa inválido');m.id=m.id||uid();merge(st().maps,[m]);mapId=m.id;save();render()})}function newNode(id){let m=currentMap(),n=m.nodes.find(x=>x.id===un(id||''));modal(n?'Editar nó':'Novo nó',field('nt','Texto',n?.text)+field('nc','Cor',n?.color||'#1953aa','color')+`<label>Conectar a</label><select id="np">${opt('','Sem conexão',n?.parent)}${m.nodes.filter(x=>x.id!==n?.id).map(x=>opt(x.id,x.text,n?.parent)).join('')}</select><p></p>`+button('Salvar',`saveNode(${idarg(n?.id||'')})`,'primary')+(n?button('Excluir',`deleteNode(${idarg(n.id)})`,'danger'):''))}function saveNode(id){let m=currentMap(),n=m.nodes.find(x=>x.id===un(id));if(!n){n={id:uid(),x:300,y:100+m.nodes.length*35};m.nodes.push(n)}n.text=$('nt').value||'Novo conceito';n.color=$('nc').value;n.parent=$('np').value;save();closeModal();drawMap()}function deleteNode(id){let m=currentMap();id=un(id);m.nodes=m.nodes.filter(x=>x.id!==id);m.nodes.forEach(n=>{if(n.parent===id)n.parent='' });save();closeModal();drawMap()}function color(c){return /^#[0-9a-f]{6}$/i.test(c)?c:'#1953aa'}function drawMap(){let m=currentMap(),el=$('mapinner');if(!m||!el)return;el.style.transform=`scale(${mapZoom})`;el.innerHTML=`<svg width="850" height="500" style="position:absolute;inset:0">${m.nodes.map(n=>{let p=m.nodes.find(x=>x.id===n.parent);return p?`<line x1="${Number(p.x)+55}" y1="${Number(p.y)+23}" x2="${Number(n.x)+55}" y2="${Number(n.y)+23}" stroke="var(--muted)" stroke-width="2"/>`:''}).join('')}</svg>`;for(let n of m.nodes){let div=document.createElement('div');div.className='node';div.textContent=n.text;div.style.left=Number(n.x)+'px';div.style.top=Number(n.y)+'px';div.style.background=color(n.color);div.ondblclick=()=>newNode(codeid(n.id));div.onpointerdown=e=>{div.setPointerCapture(e.pointerId);let x=e.clientX,y=e.clientY,ox=Number(n.x),oy=Number(n.y);div.onpointermove=ev=>{n.x=Math.max(0,Math.min(670,ox+(ev.clientX-x)/mapZoom));n.y=Math.max(0,Math.min(440,oy+(ev.clientY-y)/mapZoom));div.style.left=n.x+'px';div.style.top=n.y+'px'};div.onpointerup=()=>{div.onpointermove=null;save();if(Math.abs(n.x-ox)+Math.abs(n.y-oy)>2)drawMap()}};el.append(div)}}function mapPNG(){let m=currentMap(),c=document.createElement('canvas');c.width=850;c.height=500;let x=c.getContext('2d');x.fillStyle='#f4f7fb';x.fillRect(0,0,850,500);x.strokeStyle='#8094aa';x.lineWidth=2;m.nodes.forEach(n=>{let p=m.nodes.find(a=>a.id===n.parent);if(p){x.beginPath();x.moveTo(+p.x+60,+p.y+25);x.lineTo(+n.x+60,+n.y+25);x.stroke()}});m.nodes.forEach(n=>{x.fillStyle=color(n.color);x.fillRect(+n.x,+n.y,130,56);x.fillStyle='white';x.font='bold 13px system-ui';x.textAlign='center';let words=String(n.text).split(' '),lines=[''];for(let w of words){let i=lines.length-1;if(x.measureText(lines[i]+' '+w).width>120&&lines[i])lines.push(w);else lines[i]+=(lines[i]?' ':'')+w}lines.slice(0,3).forEach((l,i)=>x.fillText(l,+n.x+65,+n.y+17+i*15,122))});let a=document.createElement('a');a.download='mapa.png';a.href=c.toDataURL();a.click()}
+function sources(){let e=ex(),s=st();return section('Fontes e atualizações','Consulte fontes cadastradas e mantenha seu conteúdo atualizado.')+`<div class="note">Feeds públicos precisam permitir CORS. O arquivo atualizacoes.json é consultado quando o site está hospedado; no modo local, use a importação manual. Alteração de página é um sinal para conferência, não confirmação de mudança normativa.</div><div class="toolbar">${button('Verificar atualizações','checkUpdates(true)','primary')}${button('Adicionar fonte','editSource()')}${button('Importar pacote','importUpdates()')}${button('Colar JSON','pasteUpdates()')}${button('Gerar prompt para IA','aiPrompt()')}${button('Exportar fontes',"download('fontes.json',ex().fontes)")}</div><div class="grid mobileone">${e.fontes.map(f=>`<div class="card"><div class="row between"><h3>${esc(f.nome)}</h3><span class="badge">${esc(f.tipo)}</span></div><p><a href="${safeurl(f.url)}" target="_blank" rel="noopener">${esc(f.url)}</a></p><small>Itens: ${esc((f.topicos||[]).join(', ')||'Gerais')} ${f.feed?'· Feed cadastrado':''}</small><p></p>${button('Editar',`editSource(${idarg(f.id)})`)}</div>`).join('')}</div><div class="card"><h2>Novidades ${e.atualizacoes.filter(x=>!s.read.includes(x.id)).length} não lidas</h2><small>Última verificação: ${esc(s.checkedAt||'Nunca')}</small>${e.atualizacoes.length?e.atualizacoes.slice().sort((a,b)=>String(b.data).localeCompare(String(a.data))).map(x=>`<div class="topic"><div class="row between"><b>${esc(x.titulo)}</b>${!s.read.includes(x.id)?'<span class="badge">Nova</span>':''}</div><small>${fmt(x.data)} · ${esc(x.fonte||'Importação')} ${x.exemplo?'· Exemplo fictício':''}</small><p>${esc(x.descricao||'')}</p><div class="row"><a href="${safeurl(x.url)}" target="_blank" rel="noopener">Abrir fonte</a>${button(s.read.includes(x.id)?'Lida':'Marcar como lida',`markRead(${idarg(x.id)})`)}${(x.topicos||[]).map(id=>button(esc(id),`openTopic(${idarg(id)})`)).join('')}</div></div>`).join(''):empty('Sem novidades importadas.')}</div>`}function editSource(id){let f=ex().fontes.find(x=>x.id===un(id||''));modal('Fonte oficial',field('sourceName','Nome',f?.nome)+field('sourceURL','URL da página',f?.url,'url')+field('sourceFeed','URL do feed RSS/JSON (opcional)',f?.feed,'url')+field('sourceType','Tipo',f?.tipo||'legislação')+field('sourceTopics','Números dos tópicos separados por vírgula',f?.topicos?.join(', '))+button('Salvar',`saveSource(${idarg(f?.id||'')})`,'primary'))}function saveSource(id){let url=$('sourceURL').value,feed=$('sourceFeed').value;if(!/^https?:\/\//i.test(url)||feed&&!/^https?:\/\//i.test(feed)){toast('Informe URLs HTTP(S) válidas');return}let f={id:un(id)||uid(),nome:$('sourceName').value,url,feed,tipo:$('sourceType').value,topicos:$('sourceTopics').value.split(',').map(x=>x.trim()).filter(Boolean)};if(!f.nome||f.topicos.some(x=>!topic(x))){toast('Nome ou tópicos inválidos');return}merge(ex().fontes,[f]);save();closeModal();render()}function markRead(id){id=un(id);if(!st().read.includes(id))st().read.push(id);save();render()}function ingestUpdates(data,exam=ex(),state=st()){let list=Array.isArray(data)?data:data.atualizacoes||[];if(!Array.isArray(list)||list.some(x=>!x.titulo||!x.data))throw Error('Atualização inválida');let n=0;for(let x of list){let id=String(x.id||[x.url,x.data,x.titulo].join('|'));if(exam.atualizacoes.some(y=>y.id===id))continue;x={...x,id,topicos:Array.isArray(x.topicos)?x.topicos.map(String):[]};exam.atualizacoes.push(x);n++;if(!x.exemplo)for(let t of x.topicos){if(!exam.disciplinas.some(d=>d.topicos.some(a=>a.id===t)))continue;let a=state.topics[t]||(state.topics[t]={status:'none',notes:'',theory:'',last:''});a.updated=true;if(!state.reviews.some(r=>r.topic===t&&!r.done&&r.kind==='Atualização'))state.reviews.push({id:uid(),topic:t,date:today(),kind:'Atualização',done:false})}}save();return n}function applyPackage(data){let q=(data.questoes||[]).map(normalizeQ),fc=data.flashcards||[],te=data.teoria||[];if(!Array.isArray(fc)||fc.some(x=>!x.frente||!x.verso||!topic(x.topico))||!Array.isArray(te)||te.some(x=>!topic(x.topico)||typeof x.markdown!=='string'))throw Error('Teoria ou flashcards inválidos');let n=ingestUpdates(data);merge(ex().questoes,q);merge(ex().flashcards,fc.map(x=>({...x,id:x.id||uid()})));for(let t of te)tp(t.topico).theory=t.markdown;save();return `${n} novidades, ${q.length} questões, ${fc.length} cartas, ${te.length} teorias` }function importUpdates(){readFile('.json',(raw,name)=>{let data=JSON.parse(raw);if(data.tipo==='pacote-concursos-welida'){packageFiles=[{name,raw}];buildPackagePreview();go('package');return}toast(applyPackage(data));render()})}function pasteUpdates(){modal('Importar pacote JSON',area('updateJSON','Cole o JSON aqui')+button('Importar','tryPaste()','primary'))}function tryPaste(){try{let raw=$('updateJSON').value,data=JSON.parse(raw);if(data.tipo==='pacote-concursos-welida'){packageFiles=[{name:'JSON colado',raw}];buildPackagePreview();closeModal();go('package');return}toast(applyPackage(data));closeModal();render()}catch(e){toast(e.message)}}let checking=false;async function checkUpdates(manual=false){if(checking||storageBusy)return;checking=true;let e=ex(),s=st(),n=0,ok=0,fail=0;if(manual)toast('Consultando fontes e arquivo de novidades...');let fetchText=async u=>{let r=await fetch(u,{cache:'no-store',signal:AbortSignal.timeout(7000)});if(!r.ok)throw Error(r.status);return r.text()};try{await Promise.all(e.fontes.filter(f=>f.feed).map(async f=>{try{let raw=await fetchText(f.feed),a;try{let j=JSON.parse(raw);a=(j.items||j.atualizacoes||j).map(x=>({id:x.id||x.url||x.link,titulo:x.title||x.titulo,data:String(x.date_published||x.data||today()).slice(0,10),url:x.url||x.link||f.url,descricao:x.summary||x.descricao||'',fonte:f.nome,topicos:f.topicos}))}catch{let xml=new DOMParser().parseFromString(raw,'application/xml');if(xml.querySelector('parsererror'))throw Error('Feed inválido');a=[...xml.querySelectorAll('item,entry')].map(x=>{let link=x.querySelector('link'),d=new Date(x.querySelector('pubDate,published,updated')?.textContent||Date.now());return {id:x.querySelector('guid,id')?.textContent||link?.textContent||link?.getAttribute('href'),titulo:x.querySelector('title')?.textContent||'Nova publicação',data:isNaN(d)?today():d.toISOString().slice(0,10),url:link?.getAttribute('href')||link?.textContent||f.url,fonte:f.nome,topicos:f.topicos}})}if(!storageBusy&&db.exams.includes(e)){n+=ingestUpdates(a,e,s);ok++}}catch{fail++}}));if(location.protocol!=='file:'){try{let j=JSON.parse(await fetchText('./atualizacoes.json'));if(!j.concurso||j.concurso===e.id){if(!storageBusy&&db.exams.includes(e)){n+=ingestUpdates(j,e,s);ok++}}}catch{fail++}}if(storageBusy||!db.exams.includes(e))return;s.checkedAt=new Date().toLocaleString('pt-BR')+(ok?'':' (sem fonte acessível)');save();if(page==='sources'||page==='home')render();if(manual)toast(ok?`${n} novidades · ${fail} consultas indisponíveis`:'Nenhuma fonte automática acessível. Use a importação manual ou hospede o site.')}finally{checking=false}}
+function aiPrompt(){modal('Gerar prompt para IA',`<p>Escolha as fontes e os tópicos para pesquisa.</p>${ex().fontes.map(f=>`<label><input class="aiS" type="checkbox" value="${esc(f.id)}" checked> ${esc(f.nome)}</label>`).join('')}<label>Tópicos (separados por vírgula; vazio = todos)</label><input id="aiT" style="width:100%" placeholder="1.2, 5.2, 5.16.1"><p></p>${button('Gerar','makePrompt()','primary')}<textarea id="promptOut" readonly placeholder="O prompt aparecerá aqui"></textarea>${button('Copiar prompt','copyPrompt()')}`)}function makePrompt(){let ids=[...document.querySelectorAll('.aiS:checked')].map(x=>x.value),src=ex().fontes.filter(f=>ids.includes(f.id)),ts=$('aiT').value.split(',').map(x=>x.trim()).filter(Boolean),sel=topics().filter(t=>!ts.length||ts.includes(t.id));$('promptOut').value=`Pesquise apenas em fontes oficiais com busca web. Concurso: ${ex().meta.edital}. Fontes: ${src.map(f=>f.nome+' '+f.url).join('\n')}. Tópicos: ${sel.map(t=>t.id+' '+t.texto).join('\n')}. Confirme vigência e datas, não invente informações. Gere exclusivamente JSON válido no formato {"atualizacoes":[{"id":"identificador-unico","data":"AAAA-MM-DD","titulo":"","url":"https://...","fonte":"","descricao":"","topicos":["${sel[0]?.id||'1.2'}"]}],"teoria":[{"topico":"${sel[0]?.id||'1.2'}","markdown":"resumo e fontes"}],"questoes":[{"id":"nova-1","enunciado":"","alternativas":["A","B","C","D"],"gabarito":"A","comentario":"","topico":"${sel[0]?.id||'1.2'}","banca":"Autoral – IA","ano":2027,"fonte":"https://...","exemplo":false}],"flashcards":[{"id":"f-nova","frente":"","verso":"","topico":"${sel[0]?.id||'1.2'}"}]}. Questões autorais não devem ser atribuídas à IADES. Não inclua conteúdo sem fonte verificável.`}async function copyPrompt(){let t=$('promptOut');try{await navigator.clipboard.writeText(t.value);toast('Prompt copiado')}catch{t.select();toast('Use Ctrl+C para copiar')}}
+function plan(){let s=st(),w=week(),goals=s.goals,logs=w.filter(x=>x.type==='question').length,hrs=w.reduce((n,x)=>n+x.mins,0)/60,tps=w.filter(x=>x.type==='topic').length;let p=ex().programas[s.program],ds=ex().disciplinas,priority=p?.prioridades||[],weight=ds.reduce((n,d)=>n+(priority.includes(d.id)?2:1),0);return section('Ciclo de estudos','Planeje sua semana e registre o tempo de estudo.')+`<div class="grid metrics">${metric('Semanas até a prova',Math.ceil(days()/7))}${metric('Horas estudadas',hrs.toFixed(1)+'h',`Meta ${goals.horas}h`)}${metric('Questões',logs,`Meta ${goals.questoes}`)}</div><div class="card"><div class="row between"><h2>Metas semanais</h2>${button('Editar metas','editGoals()')}</div>${[['Questões',logs,goals.questoes],['Horas',hrs,goals.horas],['Tópicos',tps,goals.topicos]].map(([l,n,m])=>`<p>${l}: ${Number(n.toFixed(1))}/${m}</p>${bar(pct(n,m))}`).join('')}</div><div class="grid mobileone"><div class="card"><h2>Pomodoro</h2><label>Disciplina</label><select id="pdisc" ${pomo?'disabled':''}>${ds.map(d=>opt(d.id,d.nome,pomo?.disc)).join('')}</select><label>Duração em minutos</label><input id="pmins" type="number" min="1" max="180" value="${pomo?.min||25}" ${pomo?'disabled':''}><h1 id="pomotime" style="margin-top:10px">25:00</h1>${pomo?button('Parar e registrar','stopPomo()'):button('Iniciar foco','startPomo()','primary')}</div><div class="card"><h2>Registro manual</h2><label>Disciplina</label><select id="ldisc">${ds.map(d=>opt(d.id,d.nome,'')).join('')}</select>${field('lmins','Minutos',30,'number')}<p></p>${button('Registrar estudo','logManual()','primary')}</div></div><div class="card"><h2>Ciclo semanal sugerido</h2><p class="muted">Distribuição proporcional à meta, com peso duplo às disciplinas da ênfase. Horas editáveis. Checks dos últimos 7 dias.</p><div class="tablewrap"><table><thead><tr><th>Disciplina</th><th>Horas/sem.</th>${Array.from({length:7},(_,i)=>`<th>${fmt(dateadd(i-6)).slice(0,5)}</th>`).join('')}</tr></thead><tbody>${ds.map(d=>`<tr><td>${esc(d.nome)}</td><td><input aria-label="Horas ${esc(d.nome)}" type="number" min="0" step="0.25" style="width:75px" value="${s.schedule[d.id]??(goals.horas*(priority.includes(d.id)?2:1)/weight).toFixed(1)}" onchange="st().schedule['${d.id}']=Math.max(0,+this.value);save()"></td>${Array.from({length:7},(_,i)=>{let k=d.id+'_'+dateadd(i-6);return `<td><input aria-label="Concluir ${d.id} ${dateadd(i-6)}" type="checkbox" ${s.checks[k]?'checked':''} onchange="st().checks['${k}']=this.checked;save();if(this.checked)record('check',0,'${d.id}')"></td>`}).join('')}</tr>`).join('')}</tbody></table></div></div>`}function editGoals(){let g=st().goals;modal('Metas semanais',Object.entries({acertos:'Meta de acertos (%)',questoes:'Questões',horas:'Horas',topicos:'Tópicos'}).map(([k,v])=>field('g'+k,v,g[k],'number')).join('')+button('Salvar','saveGoals()','primary'))}function saveGoals(){let g=st().goals;for(let k of Object.keys(g)){let n=+$('g'+k).value;if(!Number.isFinite(n)||n<=0||k==='acertos'&&n>100){toast('Valor inválido');return}}for(let k of Object.keys(g))g[k]=+$('g'+k).value;save();closeModal();render()}function startPomo(){let min=+$('pmins').value;if(!Number.isFinite(min)||min<1||min>180){toast('Duração entre 1 e 180 minutos');return}pomo={disc:$('pdisc').value,min,start:Date.now(),deadline:Date.now()+min*60000};render()}function stopPomo(){if(!pomo)return;let m=Math.min(pomo.min,Math.max(0,(Date.now()-pomo.start)/60000));record('study',m,pomo.disc);pomo=null;if(page==='plan')render();toast('Tempo de foco registrado')}function logManual(){let n=+$('lmins').value;if(n<=0||!Number.isFinite(n)){toast('Minutos inválidos');return}record('study',n,$('ldisc').value);render();toast('Estudo registrado')}function clock(sec){sec=Math.max(0,Math.floor(sec));return String(Math.floor(sec/60)).padStart(2,'0')+':'+String(sec%60).padStart(2,'0')}function tick(){let r=st().session;if(r){let sec=Math.ceil((r.deadline-Date.now())/1000);if($('simtime'))$('simtime').textContent=clock(sec);if(sec<=0){if(page!=='sim')go('sim');else finishSim(true)}}if(pomo){let sec=Math.ceil((pomo.deadline-Date.now())/1000);if($('pomotime'))$('pomotime').textContent=clock(sec);if(sec<=0)stopPomo()}if($('qtime')&&qclock)$('qtime').textContent=clock((Date.now()-qstart)/1000)}
+function calendar(){let now=new Date(),d=new Date(now.getFullYear(),now.getMonth()+calOffset,1),year=d.getFullYear(),month=d.getMonth(),last=new Date(year,month+1,0).getDate(),events=Object.entries(ex().meta.datas||{});return section('Calendário','Acompanhe as datas do processo seletivo e suas revisões.')+`<div class="card"><div class="row between">${button('←','calOffset--;render()')}<h2>${esc(d.toLocaleDateString('pt-BR',{month:'long',year:'numeric'}))}</h2>${button('→','calOffset++;render()')}</div><div class="calendar">${['Dom','Seg','Ter','Qua','Qui','Sex','Sáb'].map(x=>`<small>${x}</small>`).join('')}${Array.from({length:d.getDay()},()=>'<div></div>').join('')}${Array.from({length:last},(_,i)=>{let dt=year+'-'+String(month+1).padStart(2,'0')+'-'+String(i+1).padStart(2,'0'),ev=events.filter(x=>x[1]===dt),r=st().reviews.filter(x=>x.date===dt&&!x.done);return `<div class="day ${ev.length||r.length?'event':''}"><strong>${i+1}</strong>${ev.map(x=>`<div>${esc(x[0])}</div>`).join('')}${r.length?`<div>${r.length} revisão(ões)</div>`:''}</div>`}).join('')}</div></div><div class="card" style="margin-top:15px"><h2>Datas do edital</h2>${events.map(([k,v])=>`<div class="topic row between"><b>${esc(k)}</b><span>${fmt(v)}</span></div>`).join('')}</div>`}function searchPage(){let q=$('global').value.trim().toLowerCase(),match=x=>String(x||'').toLowerCase().includes(q);if(!q)return section('Busca global','Digite uma palavra e pressione Enter.');let ts=topics().filter(t=>match(t.texto)||match(t.id)||match(t.discNome)||match(tp(t.id).notes)||match(tp(t.id).theory)),qs=ex().questoes.filter(x=>match(x.enunciado)||match(st().qnotes[x.id])),fs=ex().flashcards.filter(x=>match(x.frente)||match(x.verso)),us=ex().atualizacoes.filter(x=>match(x.titulo)||match(x.descricao));return section('Busca global',`Resultados para “${esc(q)}”`)+`<div class="card stack"><h2>Tópicos (${ts.length})</h2>${ts.map(t=>`<div class="topic row between"><span>${esc(t.id+' '+t.texto)}</span>${button('Abrir',`openTopic(${idarg(t.id)})`)}</div>`).join('')||empty('Sem tópicos.')}<h2>Questões (${qs.length})</h2>${qs.map(x=>`<div class="topic row between"><span>${esc(x.enunciado)}</span>${button('Resolver',`redo(${idarg(x.id)})`)}</div>`).join('')||empty('Sem questões.')}<h2>Flashcards (${fs.length})</h2>${fs.map(x=>`<div class="topic row between"><span>${esc(x.frente)}</span>${button('Abrir',`newFlash(${idarg(x.id)})`)}</div>`).join('')||empty('Sem cartas.')}<h2>Atualizações (${us.length})</h2>${us.map(x=>`<div class="topic row between"><span>${esc(x.titulo)}</span>${button('Abrir',"go('sources')")}</div>`).join('')||empty('Sem atualizações.')}</div>`}
+function validExam(e){if(!e||!e.meta?.nome||!e.meta?.prova||!Array.isArray(e.disciplinas)||!e.disciplinas.length)throw Error('Edital inválido: inclua meta e disciplinas');let ids=new Set();for(let d of e.disciplinas){if(!/^[A-Za-z0-9_-]+$/.test(d.id||'')||!d.nome||!['B','E'].includes(d.bloco)||!Array.isArray(d.topicos))throw Error('Disciplina inválida');for(let t of d.topicos){if(!t.id||!t.texto||ids.has(t.id))throw Error('Tópico ausente ou duplicado');ids.add(t.id)}}for(let k of ['programas','questoes','flashcards','simulados','fontes','atualizacoes']){if(e[k]==null)e[k]=[];if(!Array.isArray(e[k]))throw Error('Campo inválido: '+k)}e.id=String(e.id||uid());e.meta={questoes:100,minutos:240,corte:50,basicos:30,datas:{},...e.meta};return e}function config(){return section('Configurações e dados','Gerencie seus concursos, conteúdos e backups locais.')+storageBanner()+`<div class="grid mobileone"><div class="card"><h2>Backup completo</h2><p>Exporte todos os concursos e seu progresso. O backup não é enviado a um servidor.</p><div class="row">${button('Exportar backup',"download('backup-concursos-welida.json',db)",'primary')}${button('Importar backup','restore()')}${button('Importar pacote completo',"go('package')",'primary')}</div></div><div class="card"><h2>Concursos</h2><p>Cadastre outros processos seletivos com estrutura Básicos / Específicos.</p><div class="row">${button('Novo concurso','newExam()','primary')}${button('Importar edital JSON','importExam()')}${button('Editar edital','editExam()')}</div></div><div class="card"><h2>Exportar conteúdo</h2><div class="row">${button('Edital completo',"download('edital.json',ex())")}${button('Questões',"download('questoes.json',ex().questoes)")}${button('Flashcards',"download('flashcards.json',ex().flashcards)")}${button('Simulados',"download('simulados.json',ex().simulados)")}${button('Atualizações',"download('atualizacoes.json',{atualizacoes:ex().atualizacoes})")}</div></div><div class="card"><h2>Preferências</h2><div class="row">${button('Editar metas','editGoals()')}${button('Editar sobre o edital','editMeta()')}${button('Limpar progresso deste concurso','resetProgress()','danger')}</div><p class="muted" style="margin-top:10px">Os dados são associados a este navegador e endereço. Ao trocar de dispositivo ou hospedar o site, importe o backup.</p></div></div><div class="card"><h2>Concursos cadastrados</h2>${db.exams.map(e=>`<div class="topic row between"><b>${esc(e.meta.nome)}</b>${button('Selecionar',`selectExam(${idarg(e.id)})`)}${db.exams.length>1?button('Excluir',`deleteExam(${idarg(e.id)})`,'danger'):''}</div>`).join('')}</div>`}function selectExam(id){$('examSelect').value=un(id);$('examSelect').dispatchEvent(new Event('change'))}function deleteExam(id){id=un(id);if(db.exams.length<2||!confirm('Excluir este concurso e seu progresso?'))return;db.exams=db.exams.filter(e=>e.id!==id);delete db.states[id];db.active=db.exams[0].id;save();go('config')}function resetProgress(){if(confirm('Apagar progresso local deste concurso? O conteúdo permanece.')){db.states[ex().id]=blank();pomo=null;save();render()}}function restore(){readFile('.json',async raw=>{let x=JSON.parse(raw);if(!Array.isArray(x.exams)||!x.exams.length||!x.states||typeof x.states!=='object')throw Error('Backup inválido');x.exams=x.exams.map(validExam);if(confirm('Substituir os dados locais pelo backup?')){if(!x.exams.some(e=>e.id===x.active))x.active=x.exams[0].id;blockStorage('Restaurando backup…');try{await persist(x);db=x;location.reload()}finally{unblockStorage()}}})}function importExam(){readFile('.json',raw=>{let e=validExam(JSON.parse(raw));if(db.exams.some(x=>x.id===e.id)){if(!confirm('Substituir conteúdo do concurso existente? O progresso com os mesmos IDs será mantido.'))return}merge(db.exams,[e]);db.active=e.id;save();go('home')})}function editExam(){modal('Editar conteúdo do edital (JSON)',area('examJSON','Estrutura completa',JSON.stringify(ex(),null,2))+button('Salvar','saveExamEdit()','primary'),true)}function saveExamEdit(){try{let e=validExam(JSON.parse($('examJSON').value));e.id=ex().id;merge(db.exams,[e]);save();closeModal();go('home')}catch(e){toast(e.message)}}function newExam(){modal('Novo concurso',field('en','Nome do concurso')+field('eo','Órgão')+field('eb','Banca')+field('ea','Área')+field('ep','Data da prova','2027-01-10','date')+field('ed','Primeira disciplina','Conhecimentos gerais')+field('et','Primeiro tópico','Conteúdo a cadastrar')+button('Criar','createExam()','primary'))}function createExam(){try{let e=validExam({id:uid(),meta:{nome:$('en').value,orgao:$('eo').value,banca:$('eb').value,area:$('ea').value,prova:$('ep').value,edital:$('en').value,fase:'Prova objetiva'},disciplinas:[{id:'B1',nome:$('ed').value,bloco:'B',topicos:[{id:'1.1',texto:$('et').value}]}]});db.exams.push(e);db.active=e.id;save();closeModal();go('home')}catch(e){toast(e.message)}}
+// Importação transacional de pacotes de conteúdo (versão 1).
+const packageKinds={teoria:'resumos',questoes:'questões',flashcards:'flashcards',simulados:'simulados',mapas:'mapas mentais',atualizacoes:'atualizações'};
+let packageFiles=[],packagePreview=null,packageLoading=false;
+const pkgObject=x=>x!==null&&typeof x==='object'&&!Array.isArray(x);
+const pkgText=x=>typeof x==='string'&&x.trim().length>0;
+const pkgId=x=>pkgText(x)&&!['__proto__','constructor','prototype'].includes(x);
+function packageScreen(){return section('Importar pacote completo','Envie um ou vários arquivos JSON para distribuir conteúdo automaticamente.')+storageBanner()+`<div class="card stack"><div class="note">Nada será salvo até você confirmar. Itens inválidos serão ignorados e os demais poderão ser importados. O pacote será direcionado ao concurso indicado no JSON.</div><div id="packageDrop" class="package-drop" role="button" tabindex="0" aria-label="Selecionar arquivos JSON" onclick="$('packageInput').click()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();$('packageInput').click()}" ondragover="event.preventDefault();this.classList.add('drag')" ondragleave="this.classList.remove('drag')" ondrop="event.preventDefault();this.classList.remove('drag');addPackageFiles(event.dataTransfer.files)"><span class="package-icon">⇧</span><h2>Arraste e solte seus arquivos JSON aqui</h2><p class="muted">ou clique para selecionar • aceita vários arquivos</p></div><input id="packageInput" type="file" accept=".json,application/json" multiple hidden onchange="addPackageFiles(this.files);this.value=''">${packageFiles.length?`<div class="row between"><b>${packageFiles.length} arquivo(s) selecionado(s)</b>${button('Limpar seleção','clearPackage()')}</div>${packageFiles.map((f,i)=>`<div class="topic row between"><span>${esc(f.name)}</span>${button('Remover',`removePackage(${i})`)}</div>`).join('')}`:''}${packageLoading?'<p>Processando arquivos…</p>':''}<div id="packageResults">${packagePreview?packagePreviewHtml():''}</div></div><div class="card" style="margin-top:16px"><h2>Formato do pacote</h2><p>Tipo: <code>pacote-concursos-welida</code> · Versão: 1</p><p>Campos: teoria, questoes, flashcards, simulados, mapas e atualizacoes. Todos os campos de conteúdo são opcionais.</p>${button('Baixar modelo JSON','downloadPackageModel()')}</div>`}
+function downloadPackageModel(){download('modelo-pacote-concursos-welida.json',{tipo:'pacote-concursos-welida',versao:1,concurso:ex().id==='sesdf2027'?'residencia-sesdf-2027-enfermagem':ex().id,teoria:[],questoes:[],flashcards:[],simulados:[],mapas:[],atualizacoes:[]})}
+async function addPackageFiles(files){if(packageLoading)return;packageLoading=true;for(const f of Array.from(files)){try{packageFiles.push({name:f.name,raw:await f.text()})}catch(e){packageFiles.push({name:f.name,error:'Não foi possível ler o arquivo'})}}packageLoading=false;buildPackagePreview();if(page==='package')render()}
+function clearPackage(){if(packageLoading)return;packageFiles=[];packagePreview=null;render()}
+function removePackage(i){if(packageLoading)return;packageFiles.splice(i,1);buildPackagePreview();render()}
+function buildPackagePreview(){
+ const issues=[],entries=[],targets=new Map(),final=new Map();
+ const problem=(file,kind,index,msg)=>issues.push({file,kind,index,msg});
+ for(const f of packageFiles){let p;try{if(f.error)throw Error(f.error);p=JSON.parse(f.raw.replace(/^\uFEFF/,''))}catch(e){problem(f.name,'arquivo',null,f.error||'JSON malformado: '+e.message);continue}
+  if(!pkgObject(p)||p.tipo!=='pacote-concursos-welida'||p.versao!==1){problem(f.name,'arquivo',null,'Tipo ou versão de pacote inválidos (esperado pacote-concursos-welida, versão 1).');continue}
+  const id=p.concurso==='residencia-sesdf-2027-enfermagem'?'sesdf2027':p.concurso;
+  const exam=db.exams.find(e=>e.id===p.concurso)||db.exams.find(e=>e.id===id);
+  if(!exam){problem(f.name,'arquivo',null,'Concurso inexistente: '+String(p.concurso));continue}
+  if(!targets.has(exam.id))targets.set(exam.id,{exam,state:db.states[exam.id]||blank(),topics:new Map(exam.disciplinas.flatMap(d=>d.topicos.map(t=>[String(t.id),{id:String(t.id),disciplina:d.id,bloco:d.bloco}]))),questions:new Set(exam.questoes.map(q=>q.id))});
+  for(const kind of Object.keys(packageKinds)){if(!Object.hasOwn(p,kind))continue;if(!Array.isArray(p[kind])){problem(f.name,kind,null,'O campo deve ser uma lista.');continue}p[kind].forEach((x,i)=>entries.push({file:f.name,kind,index:i+1,x,target:targets.get(exam.id)}))}
+ }
+ const need=(ok,msg)=>{if(!ok)throw Error(msg)};
+ function validate(entry){const {kind,x,target}=entry;need(pkgObject(x),'O item deve ser um objeto.');const {exam,state,topics:ts}=target;
+  const getTopic=(v)=>{const t=ts.get(String(v));need(t,'Tópico inexistente no edital: '+String(v));return t};
+  let v,id;
+  if(kind==='teoria'){const t=getTopic(x.topico);need(pkgText(x.markdown),'Texto Markdown vazio ou inválido.');id=t.id;v={topico:id,markdown:x.markdown}}
+  else{need(pkgId(x.id),'ID ausente ou inválido.');id=x.id;
+   if(kind==='questoes'){const t=getTopic(x.topico),a=x.alternativas,g=typeof x.gabarito==='string'?x.gabarito.trim().toUpperCase():'';need(Array.isArray(a)&&a.length>=2&&a.length<=5,'A questão precisa de 2 a 5 alternativas.');need(g.length===1&&letters.slice(0,a.length).includes(g),'Gabarito fora das alternativas: '+String(x.gabarito));need(pkgText(x.enunciado)&&a.every(pkgText),'Enunciado ou alternativa vazia.');v={id,enunciado:x.enunciado,alternativas:a.slice(),gabarito:g,comentario:String(x.comentario??''),topico:t.id,bloco:t.bloco,disciplina:t.disciplina,banca:String(x.banca??''),ano:x.ano??'',fonte:String(x.fonte??''),exemplo:x.exemplo===true||x.exemplo==='true'}}
+   if(kind==='flashcards'){const t=getTopic(x.topico);need(pkgText(x.frente)&&pkgText(x.verso),'Frente ou verso vazio.');v={id,topico:t.id,frente:x.frente,verso:x.verso,exemplo:x.exemplo===true}}
+   if(kind==='simulados'){need(pkgText(x.nome)&&Array.isArray(x.questoes)&&x.questoes.length&&Number.isFinite(Number(x.minutos))&&Number(x.minutos)>0,'Nome, questões ou duração inválidos.');need(new Set(x.questoes).size===x.questoes.length,'Há questões repetidas no simulado.');const missing=x.questoes.filter(q=>!target.questions.has(q));need(!missing.length,'Questões não cadastradas ou inválidas: '+missing.join(', '));v={id,nome:x.nome,questoes:x.questoes.slice(),minutos:Number(x.minutos),exemplo:x.exemplo===true};if(x.participantes!=null)v.participantes=String(x.participantes)}
+   if(kind==='mapas'){const t=getTopic(x.topico??x.topic),ns=x.nos??x.nodes;need(pkgText(x.titulo??x.name)&&Array.isArray(ns)&&ns.length,'Título ou nós do mapa inválidos.');let ids=new Set();for(const n of ns){need(pkgObject(n)&&pkgId(n.id)&&pkgText(n.texto??n.text),'Nó sem ID ou texto.');need(!ids.has(n.id),'ID de nó repetido: '+n.id);ids.add(n.id)}const nodes=ns.map((n,i)=>{const p=n.pai??n.parent??'';need(!p||(ids.has(p)&&p!==n.id),'Conexão inválida no nó '+n.id);let angle=(i-1)*2*Math.PI/Math.max(1,ns.length-1);const coord=(v,f,max)=>typeof v==='number'&&Number.isFinite(v)?Math.max(0,Math.min(max,v)):f;return {id:n.id,text:n.texto??n.text,parent:p,x:coord(n.x,i===0?340:340+270*Math.cos(angle),670),y:coord(n.y,i===0?200:200+170*Math.sin(angle),440),color:color(n.cor??n.color??(i===0?'#1953aa':['#187f70','#b78326','#7957b6'][i%3]))}});for(const n of nodes){let seen=new Set([n.id]),p=n.parent;while(p){need(!seen.has(p),'Ciclo de conexões no mapa.');seen.add(p);p=nodes.find(z=>z.id===p)?.parent}}v={id,name:x.titulo??x.name,topic:t.id,nodes}}
+   if(kind==='atualizacoes'){need(pkgText(x.titulo)&&pkgText(x.data)&&/^\d{4}-\d{2}-\d{2}$/.test(x.data)&&!isNaN(Date.parse(x.data)),'Título ou data (AAAA-MM-DD) inválidos.');need(x.topicos==null||Array.isArray(x.topicos),'Tópicos da atualização devem ser uma lista.');const ts=(x.topicos||[]).map(t=>getTopic(t).id);v={id,titulo:x.titulo,data:x.data,topicos:[...new Set(ts)],descricao:String(x.descricao??''),fonte:String(x.fonte??''),url:String(x.url??''),exemplo:x.exemplo===true}}
+  }
+  const existing=kind==='teoria'?(state.topics[id]?.theory||''):(kind==='mapas'?state.maps:exam[kind]).find(y=>y.id===id);
+  const overwrite=kind==='teoria'&&pkgText(existing)&&existing!==v.markdown;
+  return {...entry,id,v,examId:exam.id,existing:!!existing,overwrite,oldTheory:kind==='teoria'?existing:null,unchanged:kind==='teoria'&&existing===v.markdown};
+ }
+ // Questões de todos os arquivos são validadas primeiro; simulados podem referenciá-las.
+ for(const entry of [...entries.filter(e=>e.kind==='questoes'),...entries.filter(e=>e.kind!=='questoes'&&e.kind!=='simulados'),...entries.filter(e=>e.kind==='simulados')]){try{let r=validate(entry);if(r.kind==='questoes')r.target.questions.add(r.id);final.set(JSON.stringify([r.examId,r.kind,r.id]),r)}catch(e){problem(entry.file,entry.kind,entry.index,(entry.x?.id||entry.x?.topico?String(entry.x.id||entry.x.topico)+' — ':'')+e.message)}}
+ packagePreview={items:[...final.values()],issues,targets};
+}
+function packagePreviewHtml(){const p=packagePreview;if(!p)return '';const added={},changed={};for(const k of Object.keys(packageKinds)){added[k]=p.items.filter(x=>x.kind===k&&!x.existing).length;changed[k]=p.items.filter(x=>x.kind===k&&x.existing&&!x.unchanged).length}const summary=o=>Object.keys(o).filter(k=>o[k]).map(k=>o[k]+' '+packageKinds[k]).join(', ')||'nenhum item';let replace=p.items.filter(x=>x.overwrite);return `<div class="card package-preview"><h2>Prévia da importação</h2><p><b>Serão adicionados:</b> ${summary(added)}.</p><p><b>Itens existentes para atualizar:</b> ${summary(changed)}.</p><p><b>${p.issues.length} item(ns) com problema.</b> ${p.items.filter(x=>x.unchanged).length} resumo(s) idêntico(s) sem alteração.</p><p class="muted">Concurso(s): ${[...p.targets.values()].map(t=>esc(t.exam.meta.nome)).join(' · ')||'Nenhum válido'}. IDs repetidos no lote: prevalece a última versão válida. Substituições de teoria dependem da autorização individual abaixo.</p>${replace.length?`<h3>Confirme as substituições de teoria</h3><p>Marque apenas os tópicos cujo texto você deseja substituir. As anotações pessoais serão preservadas.</p>${replace.map((x,i)=>`<details class="topic"><summary>${esc(x.target.exam.meta.nome+' · '+x.id)}</summary><div class="grid mobileone"><div><b>Texto existente</b><pre class="package-text">${esc(x.oldTheory)}</pre></div><div><b>Novo texto</b><pre class="package-text">${esc(x.v.markdown)}</pre></div></div></details><label class="row"><input type="checkbox" class="package-replace" data-i="${i}"> Substituir teoria de ${esc(x.id+' · '+x.target.exam.meta.nome)}</label>`).join('')}`:''}${p.issues.length?`<h3>Itens ignorados (${p.issues.length})</h3><div class="package-issues">${p.issues.map(x=>`<div class="topic"><b>${esc(x.file)} · ${esc(x.kind)}${x.index==null?'':' #'+x.index}</b><p class="bad">${esc(x.msg)}</p></div>`).join('')}</div>`:''}<div class="row">${p.items.some(x=>!x.unchanged)?button('Confirmar importação','confirmPackage()','primary'):''}${button('Cancelar','clearPackage()')}</div><small class="muted">Nenhuma alteração foi gravada ainda.</small></div>`}
+async function confirmPackage(){if(!packagePreview||packageLoading||storageBusy)return;const p=packagePreview,replace=p.items.filter(x=>x.overwrite),approved=new Set([...document.querySelectorAll('.package-replace:checked')].map(e=>replace[Number(e.dataset.i)]));let selected=p.items.filter(x=>!x.unchanged&&(!x.overwrite||approved.has(x)));if(!selected.length){toast('Nenhum item selecionado para importar.');return}
+ // Clonar somente na confirmação, preservando progresso e anotações. Uma gravação única.
+ const next=JSON.parse(JSON.stringify(db));let imported=0,skipped=p.issues.length+p.items.filter(x=>x.overwrite&&!approved.has(x)).length;
+ const batchIndexes=new WeakMap();function batchUpsert(arr,v){let index=batchIndexes.get(arr);if(!index){index=new Map(arr.map((y,i)=>[y.id,i]));batchIndexes.set(arr,index)}if(index.has(v.id))arr[index.get(v.id)]=v;else{index.set(v.id,arr.length);arr.push(v)}}
+ try{for(const x of selected){const e=next.exams.find(y=>y.id===x.examId);if(!e)throw Error('O concurso não existe mais.');const s=next.states[e.id]||(next.states[e.id]=blank());for(const [k,v] of Object.entries(blank()))if(s[k]==null)s[k]=v;const topicState=id=>s.topics[id]||(s.topics[id]={status:'none',notes:'',theory:'',last:'',updated:false});
+  if(x.kind==='teoria'){const a=topicState(x.id);if((a.theory||'')!==x.oldTheory)throw Error('A teoria mudou desde a prévia. Selecione os arquivos novamente.');a.theory=x.v.markdown;a.contentNew=true}
+  else if(x.kind==='mapas'){batchUpsert(s.maps,x.v);s.mapsInit=true}
+  else{batchUpsert(e[x.kind],x.v);if(x.kind==='atualizacoes'){s.read=s.read.filter(id=>id!==x.id);if(!x.v.exemplo)for(const t of x.v.topicos){topicState(t).updated=true;if(!s.reviews.some(r=>r.topic===t&&!r.done&&r.kind==='Atualização'))s.reviews.push({id:uid(),topic:t,date:today(),kind:'Atualização',done:false})}}}imported++}
+  blockStorage('Gravando pacote completo no banco de dados. Não feche esta página.');await persist(next);db=next;
+ }catch(e){toast('Não foi possível gravar o pacote: '+storageMessage(e));return}finally{unblockStorage()}
+ packageFiles=[];packagePreview=null;flashId=null;flipped=false;resetQ();render();toast(`${imported} item(ns) importado(s) com sucesso · ${skipped} ignorado(s).`);$('packageResults').innerHTML=`<div class="note"><b>Importação concluída!</b><p>${imported} item(ns) gravado(s); ${skipped} ignorado(s). Seu progresso foi preservado.</p></div>`;
+}
+
+initializeStorage();
+</script></body></html>
